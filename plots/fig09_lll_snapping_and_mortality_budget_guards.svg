@@ -1,0 +1,217 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900">
+  <rect x="0" y="0" width="1400" height="900" fill="#F8FAFC" stroke="none"/>
+  <rect x="16" y="12" width="1368" height="74" rx="8" ry="8" fill="#0F172A" stroke="#334155" stroke-width="2"/>
+  <line x1="28" y1="22" x2="28" y2="76" stroke="#1B4FD8" stroke-width="4"/>
+  <rect x="1204" y="32" width="164" height="34" rx="6" ry="6" fill="#1F2937" stroke="#1B4FD8" stroke-width="1"/>
+  <text x="1286" y="52" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#93C5FD" text-anchor="middle" font-weight="bold">TRAP_9 &amp; CLAIM D2</text>
+  <text x="42" y="42" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="20" fill="#F8FAFC" text-anchor="start" font-weight="bold">Fig 09 | LLL Diophantine Snapping Basin, Nilpotent Guard &amp; Mortality Boundary</text>
+  <text x="42" y="68" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#CBD5F5" text-anchor="start">Exact Rational LLL Recovery Phase Transition &amp; TRAP_9 Three-Way Finiteness/Mortality Audit</text>
+  <rect x="16" y="98" width="676" height="400" rx="8" ry="8" fill="#FFFFFF" stroke="#CBD5F5" stroke-width="2"/>
+  <rect x="26" y="111" width="4" height="18" data-kind="bar" fill="#1B4FD8" stroke="none"/>
+  <text x="38" y="125" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#0F172A" text-anchor="start" font-weight="bold">A. Exact LLL Snapping Recovery vs Noise Exponent k (10^(-k))</text>
+  <text x="38" y="144" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="9" fill="#475569" text-anchor="start">Simultaneous Lagarias Lattice Recovers 100% of Rational Checkpoints Once 10^(-k) &lt; 1/(2*q^2)</text>
+  <line x1="26" y1="154" x2="682" y2="154" stroke="#D1D5DB" stroke-width="1"/>
+  <rect x="32" y="167" width="12" height="12" data-kind="bar" rx="2" ry="2" fill="#059669" stroke="none"/>
+  <text x="50" y="177" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#334155" text-anchor="start" font-weight="bold">Low-Denom (q&lt;=2: A_5, 2T)</text>
+  <rect x="268" y="167" width="12" height="12" data-kind="bar" rx="2" ry="2" fill="#1B4FD8" stroke="none"/>
+  <text x="286" y="177" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#334155" text-anchor="start" font-weight="bold">Mid-Denom (q&lt;=6: Dic_3, U_2)</text>
+  <rect x="32" y="187" width="12" height="12" data-kind="bar" rx="2" ry="2" fill="#6D28D9" stroke="none"/>
+  <text x="50" y="197" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#334155" text-anchor="start" font-weight="bold">High-Denom (q=24: Conj D_4)</text>
+  <text x="32" y="219" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#475569" text-anchor="start" font-weight="bold">Exact Matrix Recovery (%)</text>
+  <line x1="74" y1="244" x2="74" y2="442" stroke="#475569" stroke-width="2"/>
+  <line x1="74" y1="442" x2="666" y2="442" stroke="#475569" stroke-width="2"/>
+  <line x1="69" y1="252" x2="74" y2="252" stroke="#475569" stroke-width="1"/>
+  <text x="66" y="256" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="end">110</text>
+  <line x1="69" y1="299" x2="74" y2="299" stroke="#475569" stroke-width="1"/>
+  <text x="66" y="303" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="end">82</text>
+  <line x1="69" y1="343" x2="74" y2="343" stroke="#475569" stroke-width="1"/>
+  <text x="66" y="347" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="end">55</text>
+  <line x1="69" y1="390" x2="74" y2="390" stroke="#475569" stroke-width="1"/>
+  <text x="66" y="394" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="end">27</text>
+  <line x1="69" y1="434" x2="74" y2="434" stroke="#475569" stroke-width="1"/>
+  <text x="66" y="438" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="end">0</text>
+  <line x1="84" y1="442" x2="84" y2="447" stroke="#475569" stroke-width="1"/>
+  <text x="84" y="461" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="middle">2</text>
+  <line x1="155" y1="442" x2="155" y2="447" stroke="#475569" stroke-width="1"/>
+  <text x="155" y="461" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="middle">3</text>
+  <line x1="227" y1="442" x2="227" y2="447" stroke="#475569" stroke-width="1"/>
+  <text x="227" y="461" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="middle">4</text>
+  <line x1="298" y1="442" x2="298" y2="447" stroke="#475569" stroke-width="1"/>
+  <text x="298" y="461" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="middle">5</text>
+  <line x1="370" y1="442" x2="370" y2="447" stroke="#475569" stroke-width="1"/>
+  <text x="370" y="461" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="middle">6</text>
+  <line x1="441" y1="442" x2="441" y2="447" stroke="#475569" stroke-width="1"/>
+  <text x="441" y="461" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="middle">7</text>
+  <line x1="513" y1="442" x2="513" y2="447" stroke="#475569" stroke-width="1"/>
+  <text x="513" y="461" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="middle">8</text>
+  <line x1="584" y1="442" x2="584" y2="447" stroke="#475569" stroke-width="1"/>
+  <text x="584" y="461" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="middle">9</text>
+  <line x1="656" y1="442" x2="656" y2="447" stroke="#475569" stroke-width="1"/>
+  <text x="656" y="461" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="middle">10</text>
+  <text x="370" y="480" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#475569" text-anchor="middle" font-weight="bold">Decimal Perturbation Exponent k (Noise ~ 10^(-k))</text>
+  <polyline points="84,352 155,332 227,269 298,269 370,269 441,269 513,269 584,269 656,269" fill="none" stroke="#059669" stroke-width="2"/>
+  <circle cx="84" cy="352" r="4" fill="#059669" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="155" cy="332" r="4" fill="#059669" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="227" cy="269" r="4" fill="#059669" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="298" cy="269" r="4" fill="#059669" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="370" cy="269" r="4" fill="#059669" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="441" cy="269" r="4" fill="#059669" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="513" cy="269" r="4" fill="#059669" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="584" cy="269" r="4" fill="#059669" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="656" cy="269" r="4" fill="#059669" stroke="#FFFFFF" stroke-width="1"/>
+  <polyline points="84,352 155,291 227,269 298,269 370,269 441,269 513,269 584,269 656,269" fill="none" stroke="#1B4FD8" stroke-width="2"/>
+  <circle cx="84" cy="352" r="4" fill="#1B4FD8" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="155" cy="291" r="4" fill="#1B4FD8" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="227" cy="269" r="4" fill="#1B4FD8" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="298" cy="269" r="4" fill="#1B4FD8" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="370" cy="269" r="4" fill="#1B4FD8" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="441" cy="269" r="4" fill="#1B4FD8" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="513" cy="269" r="4" fill="#1B4FD8" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="584" cy="269" r="4" fill="#1B4FD8" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="656" cy="269" r="4" fill="#1B4FD8" stroke="#FFFFFF" stroke-width="1"/>
+  <polyline points="84,434 155,434 227,332 298,269 370,269 441,269 513,269 584,269 656,269" fill="none" stroke="#6D28D9" stroke-width="2"/>
+  <circle cx="84" cy="434" r="4" fill="#6D28D9" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="155" cy="434" r="4" fill="#6D28D9" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="227" cy="332" r="4" fill="#6D28D9" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="298" cy="269" r="4" fill="#6D28D9" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="370" cy="269" r="4" fill="#6D28D9" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="441" cy="269" r="4" fill="#6D28D9" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="513" cy="269" r="4" fill="#6D28D9" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="584" cy="269" r="4" fill="#6D28D9" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="656" cy="269" r="4" fill="#6D28D9" stroke="#FFFFFF" stroke-width="1"/>
+  <line x1="161" y1="430" x2="198" y2="410" stroke="#6D28D9" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="191" y="402" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#6D28D9" text-anchor="start" font-weight="bold">0% (k=3)</text>
+  <text x="298" y="257" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#6D28D9" text-anchor="middle" font-weight="bold">100% (k&gt;=5)</text>
+  <rect x="708" y="98" width="676" height="400" rx="8" ry="8" fill="#FFFFFF" stroke="#CBD5F5" stroke-width="2"/>
+  <rect x="718" y="111" width="4" height="18" data-kind="bar" fill="#DC2626" stroke="none"/>
+  <text x="730" y="125" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#0F172A" text-anchor="start" font-weight="bold">B. TRAP_9C 3x3 Mortality: Min Matrix L1-Norm Across Length 1..9</text>
+  <text x="730" y="144" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#475569" text-anchor="start">Strictly Non-Zero for All |w| &lt;= 8, Collapsing to 0_{3x3} at Length 9 on YXYXXXYXY</text>
+  <line x1="718" y1="154" x2="1374" y2="154" stroke="#D1D5DB" stroke-width="1"/>
+  <rect x="724" y="167" width="12" height="12" data-kind="bar" rx="2" ry="2" fill="#DC2626" stroke="none"/>
+  <text x="742" y="177" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#334155" text-anchor="start" font-weight="bold">Min Entry L1-Norm ||M_w||_1 at Length L</text>
+  <text x="724" y="199" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#475569" text-anchor="start" font-weight="bold">Minimum L1 Matrix Norm</text>
+  <line x1="750" y1="224" x2="750" y2="458" stroke="#475569" stroke-width="2"/>
+  <line x1="750" y1="458" x2="1362" y2="458" stroke="#475569" stroke-width="2"/>
+  <line x1="745" y1="228" x2="750" y2="228" stroke="#475569" stroke-width="1"/>
+  <text x="742" y="232" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="end">8</text>
+  <line x1="745" y1="286" x2="750" y2="286" stroke="#475569" stroke-width="1"/>
+  <text x="742" y="290" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="end">6</text>
+  <line x1="745" y1="343" x2="750" y2="343" stroke="#475569" stroke-width="1"/>
+  <text x="742" y="347" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="end">4</text>
+  <line x1="745" y1="401" x2="750" y2="401" stroke="#475569" stroke-width="1"/>
+  <text x="742" y="405" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="end">2</text>
+  <line x1="745" y1="458" x2="750" y2="458" stroke="#475569" stroke-width="1"/>
+  <text x="742" y="462" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="end">0</text>
+  <line x1="793" y1="458" x2="793" y2="462" stroke="#475569" stroke-width="1"/>
+  <text x="793" y="476" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#334155" text-anchor="middle">L=1</text>
+  <rect x="770" y="343" width="46" height="115" data-kind="bar" fill="#DC2626" stroke="none"/>
+  <line x1="859" y1="458" x2="859" y2="462" stroke="#475569" stroke-width="1"/>
+  <text x="859" y="476" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#334155" text-anchor="middle">L=2</text>
+  <rect x="836" y="315" width="46" height="143" data-kind="bar" fill="#DC2626" stroke="none"/>
+  <line x1="925" y1="458" x2="925" y2="462" stroke="#475569" stroke-width="1"/>
+  <text x="925" y="476" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#334155" text-anchor="middle">L=3</text>
+  <rect x="902" y="286" width="46" height="172" data-kind="bar" fill="#DC2626" stroke="none"/>
+  <line x1="991" y1="458" x2="991" y2="462" stroke="#475569" stroke-width="1"/>
+  <text x="991" y="476" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#334155" text-anchor="middle">L=4</text>
+  <rect x="968" y="372" width="46" height="86" data-kind="bar" fill="#DC2626" stroke="none"/>
+  <line x1="1057" y1="458" x2="1057" y2="462" stroke="#475569" stroke-width="1"/>
+  <text x="1057" y="476" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#334155" text-anchor="middle">L=5</text>
+  <rect x="1034" y="372" width="46" height="86" data-kind="bar" fill="#DC2626" stroke="none"/>
+  <line x1="1123" y1="458" x2="1123" y2="462" stroke="#475569" stroke-width="1"/>
+  <text x="1123" y="476" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#334155" text-anchor="middle">L=6</text>
+  <rect x="1100" y="372" width="46" height="86" data-kind="bar" fill="#DC2626" stroke="none"/>
+  <line x1="1189" y1="458" x2="1189" y2="462" stroke="#475569" stroke-width="1"/>
+  <text x="1189" y="476" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#334155" text-anchor="middle">L=7</text>
+  <rect x="1166" y="372" width="46" height="86" data-kind="bar" fill="#DC2626" stroke="none"/>
+  <line x1="1255" y1="458" x2="1255" y2="462" stroke="#475569" stroke-width="1"/>
+  <text x="1255" y="476" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#334155" text-anchor="middle">L=8</text>
+  <rect x="1232" y="372" width="46" height="86" data-kind="bar" fill="#DC2626" stroke="none"/>
+  <line x1="1321" y1="458" x2="1321" y2="462" stroke="#475569" stroke-width="1"/>
+  <text x="1321" y="476" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#334155" text-anchor="middle">L=9</text>
+  <text x="793" y="337" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#DC2626" text-anchor="middle" font-weight="bold">4</text>
+  <text x="859" y="309" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#DC2626" text-anchor="middle" font-weight="bold">5</text>
+  <text x="925" y="280" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#DC2626" text-anchor="middle" font-weight="bold">6</text>
+  <text x="991" y="366" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#DC2626" text-anchor="middle" font-weight="bold">3</text>
+  <text x="1057" y="366" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#DC2626" text-anchor="middle" font-weight="bold">3</text>
+  <text x="1123" y="366" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#DC2626" text-anchor="middle" font-weight="bold">3</text>
+  <text x="1189" y="366" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#DC2626" text-anchor="middle" font-weight="bold">3</text>
+  <text x="1255" y="366" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#DC2626" text-anchor="middle" font-weight="bold">3</text>
+  <text x="1321" y="440" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#DC2626" text-anchor="middle" font-weight="bold">0</text>
+  <rect x="16" y="514" width="1368" height="374" rx="8" ry="8" fill="#FFFFFF" stroke="#CBD5F5" stroke-width="2"/>
+  <rect x="26" y="527" width="4" height="18" data-kind="bar" fill="#D97706" stroke="none"/>
+  <text x="38" y="541" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#0F172A" text-anchor="start" font-weight="bold">C. TRAP_9 Epistemic Boundary Table: Jordan Growth, Full Zero-Root Stripping &amp; Mortality</text>
+  <text x="38" y="560" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#475569" text-anchor="start">Preventing Both False-Infinite Bugs on Nilpotent Dyck_{2,2} and Hung Loops on Undecidable Mortality</text>
+  <line x1="26" y1="570" x2="1374" y2="570" stroke="#D1D5DB" stroke-width="1"/>
+  <rect x="30" y="580" width="209" height="38" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="134" y="601" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#F8FAFC" text-anchor="middle" font-weight="bold">Trap Case</text>
+  <rect x="239" y="580" width="218" height="38" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="348" y="601" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#F8FAFC" text-anchor="middle" font-weight="bold">Generator Property</text>
+  <rect x="457" y="580" width="237" height="38" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="575" y="601" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#F8FAFC" text-anchor="middle" font-weight="bold">Minimal Poly mu(lambda)</text>
+  <rect x="694" y="580" width="246" height="38" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="817" y="601" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#F8FAFC" text-anchor="middle" font-weight="bold">Zero-Stripped tilde_mu</text>
+  <rect x="940" y="580" width="246" height="38" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="1063" y="601" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#F8FAFC" text-anchor="middle" font-weight="bold">Epistemic Verdict</text>
+  <rect x="1186" y="580" width="184" height="38" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="1278" y="601" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#F8FAFC" text-anchor="middle" font-weight="bold">Regime</text>
+  <rect x="30" y="618" width="209" height="38" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="134" y="639" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">TRAP_9A (Jordan)</text>
+  <rect x="239" y="618" width="218" height="38" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="348" y="639" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">M_a^2 = M_b^2 = I_3</text>
+  <rect x="457" y="618" width="237" height="38" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="575" y="639" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">mu(M_a M_b) = (l - 1)^2</text>
+  <rect x="694" y="618" width="246" height="38" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="817" y="639" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">(l - 1)^2 (gcd deg 1)</text>
+  <rect x="940" y="618" width="246" height="38" fill="#FFD8D8" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1063" y="639" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#B91C1C" text-anchor="middle" font-weight="bold">FALSIFIED_COUNTEREXAMPLE</text>
+  <rect x="1186" y="618" width="184" height="38" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1278" y="639" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">E1_UNCONDITIONAL</text>
+  <rect x="30" y="656" width="209" height="38" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="134" y="677" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">TRAP_9B (Nilpotent)</text>
+  <rect x="239" y="656" width="218" height="38" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="348" y="677" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">N^2 != 0, N^3 = 0</text>
+  <rect x="457" y="656" width="237" height="38" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="575" y="677" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">mu(N) = l^3 (v_0 = 3)</text>
+  <rect x="694" y="656" width="246" height="38" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="817" y="677" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">tilde_mu = 1 (gcd deg 0)</text>
+  <rect x="940" y="656" width="246" height="38" fill="#DCFCDA" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1063" y="677" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#047857" text-anchor="middle" font-weight="bold">CERTIFIED_EXACT (|S|=3)</text>
+  <rect x="1186" y="656" width="184" height="38" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1278" y="677" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">E1_UNCONDITIONAL</text>
+  <rect x="30" y="694" width="209" height="38" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="134" y="715" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">Buggy min(1, v_0)</text>
+  <rect x="239" y="694" width="218" height="38" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="348" y="715" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">Naive single-0 strip</text>
+  <rect x="457" y="694" width="237" height="38" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="575" y="715" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">l^3 / l^1 = l^2</text>
+  <rect x="694" y="694" width="246" height="38" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="817" y="715" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">gcd(l^2, 2l) = l != 1</text>
+  <rect x="940" y="694" width="246" height="38" fill="#FFD8D8" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1063" y="715" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#B91C1C" text-anchor="middle" font-weight="bold">FALSE POSITIVE CAUGHT!</text>
+  <rect x="1186" y="694" width="184" height="38" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1278" y="715" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">REJECTED BY GATE</text>
+  <rect x="30" y="732" width="209" height="38" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="134" y="753" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">TRAP_9C (Len-9 Zero)</text>
+  <rect x="239" y="732" width="218" height="38" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="348" y="753" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">Non-nilpotent X, Y</text>
+  <rect x="457" y="732" width="237" height="38" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="575" y="753" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">No zero for |w| &lt;= 8</text>
+  <rect x="694" y="732" width="246" height="38" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="817" y="753" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">Hits 0 on YXYXXXYXY</text>
+  <rect x="940" y="732" width="246" height="38" fill="#FFD8D8" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1063" y="753" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#B91C1C" text-anchor="middle" font-weight="bold">FALSIFIED_COUNTEREXAMPLE</text>
+  <rect x="1186" y="732" width="184" height="38" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1278" y="753" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">E1_UNCONDITIONAL</text>
+  <rect x="30" y="770" width="209" height="38" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="134" y="791" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">Unbounded Mortality</text>
+  <rect x="239" y="770" width="218" height="38" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="348" y="791" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">Infinite SL_3(Z) pair</text>
+  <rect x="457" y="770" width="237" height="38" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="575" y="791" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">Paterson Undecidable</text>
+  <rect x="694" y="770" width="246" height="38" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="817" y="791" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">Cap Reached Cleanly</text>
+  <rect x="940" y="770" width="246" height="38" fill="#FDDF8A" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1063" y="791" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#B45309" text-anchor="middle" font-weight="bold">OPEN_BUDGET_EXCEEDED</text>
+  <rect x="1186" y="770" width="184" height="38" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1278" y="791" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">E3_BUDGET_GUARDED</text>
+</svg>

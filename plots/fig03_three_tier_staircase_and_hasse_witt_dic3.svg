@@ -1,0 +1,275 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900">
+  <rect x="0" y="0" width="1400" height="900" fill="#F8FAFC" stroke="none"/>
+  <rect x="16" y="12" width="1368" height="74" rx="8" ry="8" fill="#0F172A" stroke="#334155" stroke-width="2"/>
+  <line x1="28" y1="22" x2="28" y2="76" stroke="#6D28D9" stroke-width="4"/>
+  <rect x="1228" y="32" width="140" height="34" rx="6" ry="6" fill="#1F2937" stroke="#6D28D9" stroke-width="1"/>
+  <text x="1298" y="52" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#93C5FD" text-anchor="middle" font-weight="bold">CLAIMS C2 &amp; C3</text>
+  <text x="42" y="42" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="20" fill="#F8FAFC" text-anchor="start" font-weight="bold">Fig 03 | Three-Tier Arithmetic Staircase &amp; Two-Sector Dic_3 Resolution</text>
+  <text x="42" y="68" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#CBD5F5" text-anchor="start">Global Dic_3 (4,4,5) via O(5,Z) Remak Lift vs Spinor z=-I Dic_3 (4,4,6) Pure Hasse-Witt +2 Jump</text>
+  <rect x="16" y="98" width="676" height="400" rx="8" ry="8" fill="#FFFFFF" stroke="#CBD5F5" stroke-width="2"/>
+  <rect x="26" y="111" width="4" height="18" data-kind="bar" fill="#1B4FD8" stroke="none"/>
+  <text x="38" y="125" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#0F172A" text-anchor="start" font-weight="bold">A. Minimal Dimension Staircase (d_O(R), d_GL(Z), d_O(Q))</text>
+  <text x="38" y="144" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#475569" text-anchor="start">Global Dic_3 (4,4,5, Delta=+1) vs Spinor Dic_3 z=-I (4,4,6, Delta_spin=+2)</text>
+  <line x1="26" y1="154" x2="682" y2="154" stroke="#D1D5DB" stroke-width="1"/>
+  <rect x="32" y="167" width="12" height="12" data-kind="bar" rx="2" ry="2" fill="#0284C7" stroke="none"/>
+  <text x="50" y="177" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#334155" text-anchor="start" font-weight="bold">d_O(R)</text>
+  <rect x="116" y="167" width="12" height="12" data-kind="bar" rx="2" ry="2" fill="#1B4FD8" stroke="none"/>
+  <text x="134" y="177" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#334155" text-anchor="start" font-weight="bold">d_GL(Z)</text>
+  <rect x="208" y="167" width="12" height="12" data-kind="bar" rx="2" ry="2" fill="#DC2626" stroke="none"/>
+  <text x="226" y="177" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#334155" text-anchor="start" font-weight="bold">d_O(Q)</text>
+  <text x="32" y="199" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#475569" text-anchor="start" font-weight="bold">Minimal Embedding Dimension d</text>
+  <line x1="58" y1="224" x2="58" y2="458" stroke="#475569" stroke-width="2"/>
+  <line x1="58" y1="458" x2="670" y2="458" stroke="#475569" stroke-width="2"/>
+  <line x1="53" y1="228" x2="58" y2="228" stroke="#475569" stroke-width="1"/>
+  <text x="50" y="232" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="end">7</text>
+  <line x1="53" y1="360" x2="58" y2="360" stroke="#475569" stroke-width="1"/>
+  <text x="50" y="364" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="end">3</text>
+  <line x1="53" y1="393" x2="58" y2="393" stroke="#475569" stroke-width="1"/>
+  <text x="50" y="397" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="end">2</text>
+  <line x1="53" y1="426" x2="58" y2="426" stroke="#475569" stroke-width="1"/>
+  <text x="50" y="430" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="end">1</text>
+  <line x1="53" y1="458" x2="58" y2="458" stroke="#475569" stroke-width="1"/>
+  <text x="50" y="462" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="end">0</text>
+  <line x1="127" y1="458" x2="127" y2="462" stroke="#475569" stroke-width="1"/>
+  <text x="127" y="476" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#334155" text-anchor="middle">Z_5</text>
+  <rect x="87" y="393" width="25" height="65" data-kind="bar" fill="#0284C7" stroke="none"/>
+  <rect x="115" y="327" width="25" height="131" data-kind="bar" fill="#1B4FD8" stroke="none"/>
+  <rect x="143" y="294" width="25" height="164" data-kind="bar" fill="#DC2626" stroke="none"/>
+  <line x1="246" y1="458" x2="246" y2="462" stroke="#475569" stroke-width="1"/>
+  <text x="246" y="476" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#334155" text-anchor="middle">A_5</text>
+  <rect x="206" y="360" width="25" height="98" data-kind="bar" fill="#0284C7" stroke="none"/>
+  <rect x="234" y="327" width="25" height="131" data-kind="bar" fill="#1B4FD8" stroke="none"/>
+  <rect x="262" y="294" width="25" height="164" data-kind="bar" fill="#DC2626" stroke="none"/>
+  <line x1="365" y1="458" x2="365" y2="462" stroke="#475569" stroke-width="1"/>
+  <text x="365" y="476" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#334155" text-anchor="middle">S_5</text>
+  <rect x="325" y="327" width="25" height="131" data-kind="bar" fill="#0284C7" stroke="none"/>
+  <rect x="353" y="327" width="25" height="131" data-kind="bar" fill="#1B4FD8" stroke="none"/>
+  <rect x="381" y="294" width="25" height="164" data-kind="bar" fill="#DC2626" stroke="none"/>
+  <line x1="484" y1="458" x2="484" y2="462" stroke="#475569" stroke-width="1"/>
+  <text x="484" y="476" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#334155" text-anchor="middle">Dic_3 Glob</text>
+  <rect x="444" y="327" width="25" height="131" data-kind="bar" fill="#0284C7" stroke="none"/>
+  <rect x="472" y="327" width="25" height="131" data-kind="bar" fill="#1B4FD8" stroke="none"/>
+  <rect x="500" y="294" width="25" height="164" data-kind="bar" fill="#DC2626" stroke="none"/>
+  <line x1="603" y1="458" x2="603" y2="462" stroke="#475569" stroke-width="1"/>
+  <text x="603" y="476" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#334155" text-anchor="middle">Dic_3 Spin</text>
+  <rect x="563" y="327" width="25" height="131" data-kind="bar" fill="#0284C7" stroke="none"/>
+  <rect x="591" y="327" width="25" height="131" data-kind="bar" fill="#1B4FD8" stroke="none"/>
+  <rect x="619" y="261" width="25" height="197" data-kind="bar" fill="#DC2626" stroke="none"/>
+  <text x="99" y="387" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0284C7" text-anchor="middle" font-weight="bold">2</text>
+  <text x="127" y="321" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#1B4FD8" text-anchor="middle" font-weight="bold">4</text>
+  <text x="155" y="288" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#DC2626" text-anchor="middle" font-weight="bold">5</text>
+  <text x="218" y="354" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0284C7" text-anchor="middle" font-weight="bold">3</text>
+  <text x="246" y="321" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#1B4FD8" text-anchor="middle" font-weight="bold">4</text>
+  <text x="274" y="288" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#DC2626" text-anchor="middle" font-weight="bold">5</text>
+  <text x="337" y="321" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0284C7" text-anchor="middle" font-weight="bold">4</text>
+  <text x="365" y="321" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#1B4FD8" text-anchor="middle" font-weight="bold">4</text>
+  <text x="393" y="288" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#DC2626" text-anchor="middle" font-weight="bold">5</text>
+  <text x="456" y="321" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0284C7" text-anchor="middle" font-weight="bold">4</text>
+  <text x="484" y="321" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#1B4FD8" text-anchor="middle" font-weight="bold">4</text>
+  <text x="512" y="288" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#DC2626" text-anchor="middle" font-weight="bold">5</text>
+  <text x="575" y="321" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0284C7" text-anchor="middle" font-weight="bold">4</text>
+  <text x="603" y="321" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#1B4FD8" text-anchor="middle" font-weight="bold">4</text>
+  <text x="631" y="255" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#DC2626" text-anchor="middle" font-weight="bold">6</text>
+  <rect x="708" y="98" width="676" height="400" rx="8" ry="8" fill="#FFFFFF" stroke="#CBD5F5" stroke-width="2"/>
+  <rect x="718" y="111" width="4" height="18" data-kind="bar" fill="#DC2626" stroke="none"/>
+  <text x="730" y="125" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#0F172A" text-anchor="start" font-weight="bold">B. Complete Two-Sector Dic_3 (|G|=12) Orthogonal Audit</text>
+  <text x="730" y="144" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#475569" text-anchor="start">O(4,Q) Impossible Globally (Spin HW + Red v_3=1); O(5,Z) Global vs O(6,Q) Spinor</text>
+  <line x1="718" y1="154" x2="1374" y2="154" stroke="#D1D5DB" stroke-width="1"/>
+  <rect x="722" y="164" width="115" height="30" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="779" y="181" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#F8FAFC" text-anchor="middle" font-weight="bold">Dim &amp; Sector</text>
+  <rect x="837" y="164" width="180" height="30" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="927" y="181" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#F8FAFC" text-anchor="middle" font-weight="bold">Form / Embedding</text>
+  <rect x="1017" y="164" width="86" height="30" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="1060" y="181" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#F8FAFC" text-anchor="middle" font-weight="bold">det(G)</text>
+  <rect x="1103" y="164" width="86" height="30" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="1146" y="181" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#F8FAFC" text-anchor="middle" font-weight="bold">(c_2,c_3)</text>
+  <rect x="1189" y="164" width="181" height="30" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="1279" y="181" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#F8FAFC" text-anchor="middle" font-weight="bold">O(d, Q) Verdict</text>
+  <rect x="722" y="194" width="115" height="30" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="779" y="211" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">d=4 Spin z=-I</text>
+  <rect x="837" y="194" width="180" height="30" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="927" y="211" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">diag(1, 1, 3, 3)</text>
+  <rect x="1017" y="194" width="86" height="30" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1060" y="211" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">9 = 3^2</text>
+  <rect x="1103" y="194" width="86" height="30" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1146" y="211" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">(-1,-1)</text>
+  <rect x="1189" y="194" width="181" height="30" fill="#FFD8D8" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1279" y="211" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#B91C1C" text-anchor="middle" font-weight="bold">BLOCKED (Hasse-Witt)</text>
+  <rect x="722" y="224" width="115" height="30" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="779" y="241" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">d=4 Red 2+2</text>
+  <rect x="837" y="224" width="180" height="30" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="927" y="241" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">I_2 (+) G_A2 (Z_4xS_3)</text>
+  <rect x="1017" y="224" width="86" height="30" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1060" y="241" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">3 (v_3=1)</text>
+  <rect x="1103" y="224" width="86" height="30" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1146" y="241" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">(+1,+1)</text>
+  <rect x="1189" y="224" width="181" height="30" fill="#FFD8D8" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1279" y="241" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#B91C1C" text-anchor="middle" font-weight="bold">BLOCKED (Odd v_3=1)</text>
+  <rect x="722" y="254" width="115" height="30" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="779" y="271" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">d=5 Global</text>
+  <rect x="837" y="254" width="180" height="30" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="927" y="271" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">O(2,Z)(+)O(3,Z) Remak</text>
+  <rect x="1017" y="254" width="86" height="30" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1060" y="271" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">1 = 1^2</text>
+  <rect x="1103" y="254" width="86" height="30" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1146" y="271" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">(+1,+1)</text>
+  <rect x="1189" y="254" width="181" height="30" fill="#DCFCDA" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1279" y="271" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#047857" text-anchor="middle" font-weight="bold">UNLOCKED O(5,Z) |G|=12</text>
+  <rect x="722" y="284" width="115" height="30" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="779" y="301" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">d=5 Spin z=-I</text>
+  <rect x="837" y="284" width="180" height="30" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="927" y="301" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">diag(1, 1, 3, 3, 1)</text>
+  <rect x="1017" y="284" width="86" height="30" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1060" y="301" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">9 = 3^2</text>
+  <rect x="1103" y="284" width="86" height="30" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1146" y="301" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">(-1,-1)</text>
+  <rect x="1189" y="284" width="181" height="30" fill="#FFD8D8" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1279" y="301" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#B91C1C" text-anchor="middle" font-weight="bold">BLOCKED (Spin + HW)</text>
+  <rect x="722" y="314" width="115" height="30" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="779" y="331" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">d=6 Spin z=-I</text>
+  <rect x="837" y="314" width="180" height="30" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="927" y="331" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">diag(1,1,3,3,3,3)</text>
+  <rect x="1017" y="314" width="86" height="30" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1060" y="331" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">81 = 9^2</text>
+  <rect x="1103" y="314" width="86" height="30" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1146" y="331" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">(+1,+1)</text>
+  <rect x="1189" y="314" width="181" height="30" fill="#DCFCDA" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1279" y="331" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#047857" text-anchor="middle" font-weight="bold">UNLOCKED O(6,Q) L^TL</text>
+  <rect x="722" y="370" width="210" height="96" rx="6" ry="6" fill="#F1F5F9" stroke="#1B4FD8" stroke-width="2"/>
+  <text x="827" y="392" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#475569" text-anchor="middle" font-weight="bold">Global Dic_3</text>
+  <text x="827" y="424" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="20" fill="#1B4FD8" text-anchor="middle" font-weight="bold">(4, 4, 5)</text>
+  <text x="827" y="456" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#334155" text-anchor="middle">Delta=+1 via O(5,Z)</text>
+  <rect x="940" y="370" width="210" height="96" rx="6" ry="6" fill="#F1F5F9" stroke="#DC2626" stroke-width="2"/>
+  <text x="1045" y="392" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#475569" text-anchor="middle" font-weight="bold">Spinor Dic_3 z=-I</text>
+  <text x="1045" y="424" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="20" fill="#DC2626" text-anchor="middle" font-weight="bold">(4, 4, 6)</text>
+  <text x="1045" y="456" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#334155" text-anchor="middle">Delta_spin=+2 B=(-1,-3)</text>
+  <rect x="1158" y="370" width="210" height="96" rx="6" ry="6" fill="#F1F5F9" stroke="#D97706" stroke-width="2"/>
+  <text x="1263" y="392" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#475569" text-anchor="middle" font-weight="bold">O(4, Q) Barrier</text>
+  <text x="1263" y="424" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="20" fill="#D97706" text-anchor="middle" font-weight="bold">IMPOSSIBLE</text>
+  <text x="1263" y="456" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#334155" text-anchor="middle">Spin HW + Red v_3=1</text>
+  <rect x="16" y="514" width="1368" height="374" rx="8" ry="8" fill="#FFFFFF" stroke="#CBD5F5" stroke-width="2"/>
+  <rect x="26" y="527" width="4" height="18" data-kind="bar" fill="#059669" stroke="none"/>
+  <text x="38" y="541" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#0F172A" text-anchor="start" font-weight="bold">C. Phi_5 Gram 5-Adic Obstruction (Z_5, A_5, S_5) &amp; Spinor Lagrange Lift L^T L = 3 I_4</text>
+  <text x="38" y="560" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#475569" text-anchor="start">Odd v_5(det G) Blocks d=4 for Phi_5 Family; Explicit 4x4 Integer L Unlocks Spinor Dic_3 in O(6, Q)</text>
+  <line x1="26" y1="570" x2="1374" y2="570" stroke="#D1D5DB" stroke-width="1"/>
+  <rect x="30" y="580" width="92" height="34" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="76" y="599" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#F8FAFC" text-anchor="middle" font-weight="bold">(u, v)</text>
+  <rect x="122" y="580" width="196" height="34" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="220" y="599" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#F8FAFC" text-anchor="middle" font-weight="bold">det G_Phi5(u, v)</text>
+  <rect x="318" y="580" width="196" height="34" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="416" y="599" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#F8FAFC" text-anchor="middle" font-weight="bold">5-Adic Valuation</text>
+  <rect x="514" y="580" width="176" height="34" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="602" y="599" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#F8FAFC" text-anchor="middle" font-weight="bold">O(4, Q) Status</text>
+  <rect x="30" y="614" width="92" height="34" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="76" y="633" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">(2, 1)</text>
+  <rect x="122" y="614" width="196" height="34" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="220" y="633" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">5</text>
+  <rect x="318" y="614" width="196" height="34" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="416" y="633" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">v_5 = 1 (odd)</text>
+  <rect x="514" y="614" width="176" height="34" fill="#FFD8D8" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="602" y="633" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#B91C1C" text-anchor="middle" font-weight="bold">Not in (Q*)^2</text>
+  <rect x="30" y="648" width="92" height="34" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="76" y="667" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">(0, 1)</text>
+  <rect x="122" y="648" width="196" height="34" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="220" y="667" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">5</text>
+  <rect x="318" y="648" width="196" height="34" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="416" y="667" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">v_5 = 1 (odd)</text>
+  <rect x="514" y="648" width="176" height="34" fill="#FFD8D8" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="602" y="667" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#B91C1C" text-anchor="middle" font-weight="bold">Not in (Q*)^2</text>
+  <rect x="30" y="682" width="92" height="34" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="76" y="701" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">(2, 2)</text>
+  <rect x="122" y="682" width="196" height="34" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="220" y="701" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">125</text>
+  <rect x="318" y="682" width="196" height="34" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="416" y="701" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">v_5 = 3 (odd)</text>
+  <rect x="514" y="682" width="176" height="34" fill="#FFD8D8" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="602" y="701" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#B91C1C" text-anchor="middle" font-weight="bold">Not in (Q*)^2</text>
+  <rect x="30" y="716" width="92" height="34" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="76" y="735" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">(4, 1)</text>
+  <rect x="122" y="716" width="196" height="34" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="220" y="735" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">5</text>
+  <rect x="318" y="716" width="196" height="34" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="416" y="735" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">v_5 = 1 (odd)</text>
+  <rect x="514" y="716" width="176" height="34" fill="#FFD8D8" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="602" y="735" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#B91C1C" text-anchor="middle" font-weight="bold">Not in (Q*)^2</text>
+  <rect x="30" y="750" width="92" height="34" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="76" y="769" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">(2, 3)</text>
+  <rect x="122" y="750" width="196" height="34" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="220" y="769" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">605</text>
+  <rect x="318" y="750" width="196" height="34" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="416" y="769" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">v_5 = 1 (odd)</text>
+  <rect x="514" y="750" width="176" height="34" fill="#FFD8D8" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="602" y="769" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#B91C1C" text-anchor="middle" font-weight="bold">Not in (Q*)^2</text>
+  <rect x="714" y="580" width="100" height="34" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="764" y="599" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="9" fill="#F8FAFC" text-anchor="middle" font-weight="bold">Lagrange Row</text>
+  <rect x="814" y="580" width="100" height="34" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="864" y="599" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#F8FAFC" text-anchor="middle" font-weight="bold">Col 1</text>
+  <rect x="914" y="580" width="100" height="34" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="964" y="599" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#F8FAFC" text-anchor="middle" font-weight="bold">Col 2</text>
+  <rect x="1014" y="580" width="107" height="34" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="1067" y="599" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#F8FAFC" text-anchor="middle" font-weight="bold">Col 3</text>
+  <rect x="1121" y="580" width="80" height="34" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="1161" y="599" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#F8FAFC" text-anchor="middle" font-weight="bold">Col 4</text>
+  <rect x="1201" y="580" width="169" height="34" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="1285" y="599" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#F8FAFC" text-anchor="middle" font-weight="bold">Identity L^T L</text>
+  <rect x="714" y="614" width="100" height="34" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="764" y="633" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">Row 1</text>
+  <rect x="814" y="614" width="100" height="34" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="864" y="633" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">+1</text>
+  <rect x="914" y="614" width="100" height="34" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="964" y="633" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">+1</text>
+  <rect x="1014" y="614" width="107" height="34" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1067" y="633" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">+1</text>
+  <rect x="1121" y="614" width="80" height="34" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1161" y="633" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">0</text>
+  <rect x="1201" y="614" width="169" height="34" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1285" y="633" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">Col_1 . Col_1 = 3</text>
+  <rect x="714" y="648" width="100" height="34" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="764" y="667" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">Row 2</text>
+  <rect x="814" y="648" width="100" height="34" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="864" y="667" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">+1</text>
+  <rect x="914" y="648" width="100" height="34" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="964" y="667" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">-1</text>
+  <rect x="1014" y="648" width="107" height="34" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1067" y="667" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">0</text>
+  <rect x="1121" y="648" width="80" height="34" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1161" y="667" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">+1</text>
+  <rect x="1201" y="648" width="169" height="34" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1285" y="667" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">Col_2 . Col_2 = 3</text>
+  <rect x="714" y="682" width="100" height="34" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="764" y="701" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">Row 3</text>
+  <rect x="814" y="682" width="100" height="34" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="864" y="701" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">+1</text>
+  <rect x="914" y="682" width="100" height="34" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="964" y="701" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">0</text>
+  <rect x="1014" y="682" width="107" height="34" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1067" y="701" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">-1</text>
+  <rect x="1121" y="682" width="80" height="34" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1161" y="701" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">-1</text>
+  <rect x="1201" y="682" width="169" height="34" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1285" y="701" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">Col_3 . Col_3 = 3</text>
+  <rect x="714" y="716" width="100" height="34" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="764" y="735" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">Row 4</text>
+  <rect x="814" y="716" width="100" height="34" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="864" y="735" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">0</text>
+  <rect x="914" y="716" width="100" height="34" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="964" y="735" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">-1</text>
+  <rect x="1014" y="716" width="107" height="34" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1067" y="735" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">+1</text>
+  <rect x="1121" y="716" width="80" height="34" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1161" y="735" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">-1</text>
+  <rect x="1201" y="716" width="169" height="34" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1285" y="735" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">Col_4 . Col_4 = 3</text>
+  <rect x="714" y="750" width="100" height="34" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="764" y="769" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">Isometry</text>
+  <rect x="814" y="750" width="100" height="34" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="864" y="769" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" fill="#0F172A" text-anchor="middle">V = L[:,0:2]</text>
+  <rect x="914" y="750" width="100" height="34" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="964" y="769" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" fill="#0F172A" text-anchor="middle">W = L[:,2:4]</text>
+  <rect x="1014" y="750" width="107" height="34" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1067" y="769" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" fill="#0F172A" text-anchor="middle">V^T V = 3 I_2</text>
+  <rect x="1121" y="750" width="80" height="34" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1161" y="769" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" fill="#0F172A" text-anchor="middle">V^T W = 0</text>
+  <rect x="1201" y="750" width="169" height="34" fill="#DCFCDA" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1285" y="769" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" fill="#047857" text-anchor="middle" font-weight="bold">Spinor Dic_3 -&gt; O(6,Q)</text>
+</svg>

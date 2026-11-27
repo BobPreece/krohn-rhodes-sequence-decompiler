@@ -1,0 +1,219 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900">
+  <rect x="0" y="0" width="1400" height="900" fill="#F8FAFC" stroke="none"/>
+  <rect x="16" y="12" width="1368" height="74" rx="8" ry="8" fill="#0F172A" stroke="#334155" stroke-width="2"/>
+  <line x1="28" y1="22" x2="28" y2="76" stroke="#D97706" stroke-width="4"/>
+  <rect x="1204" y="32" width="164" height="34" rx="6" ry="6" fill="#1F2937" stroke="#D97706" stroke-width="1"/>
+  <text x="1286" y="52" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#93C5FD" text-anchor="middle" font-weight="bold">TRAP_7 &amp; CLAIM D1</text>
+  <text x="42" y="42" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="20" fill="#F8FAFC" text-anchor="start" font-weight="bold">Fig 08 | Parasitic W_b Extrapolation Collapse &amp; Recency-Shortcut Falsifier</text>
+  <text x="42" y="68" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#CBD5F5" text-anchor="start">Howe (2026) Additive Drift Recovery (--strip-wb) &amp; TRAP_7 Length-10 Parity Impostor w* = 1000000001</text>
+  <rect x="16" y="98" width="676" height="408" rx="8" ry="8" fill="#FFFFFF" stroke="#CBD5F5" stroke-width="2"/>
+  <rect x="26" y="111" width="4" height="18" data-kind="bar" fill="#059669" stroke="none"/>
+  <text x="38" y="125" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#0F172A" text-anchor="start" font-weight="bold">A. 16x Length Extrapolation: Unstripped W_b != 0 vs W_b := 0</text>
+  <text x="38" y="144" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#475569" text-anchor="start">100% In-Distribution Accuracy (T &lt;= 16) Collapses Under Additive Drift Unless W_b Stripped</text>
+  <line x1="26" y1="154" x2="682" y2="154" stroke="#D1D5DB" stroke-width="1"/>
+  <rect x="32" y="167" width="12" height="12" data-kind="bar" rx="2" ry="2" fill="#059669" stroke="none"/>
+  <text x="50" y="177" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#334155" text-anchor="start" font-weight="bold">Stripped W_b := 0 (A_5 &amp; S_5)</text>
+  <rect x="300" y="167" width="12" height="12" data-kind="bar" rx="2" ry="2" fill="#DC2626" stroke="none"/>
+  <text x="318" y="177" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#334155" text-anchor="start" font-weight="bold">Unstripped W_b != 0 (A_5)</text>
+  <rect x="32" y="187" width="12" height="12" data-kind="bar" rx="2" ry="2" fill="#D97706" stroke="none"/>
+  <text x="50" y="197" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#334155" text-anchor="start" font-weight="bold">Unstripped W_b != 0 (S_5)</text>
+  <text x="32" y="219" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#475569" text-anchor="start" font-weight="bold">Exact Group State Accuracy (%)</text>
+  <line x1="74" y1="244" x2="74" y2="450" stroke="#475569" stroke-width="2"/>
+  <line x1="74" y1="450" x2="666" y2="450" stroke="#475569" stroke-width="2"/>
+  <line x1="69" y1="252" x2="74" y2="252" stroke="#475569" stroke-width="1"/>
+  <text x="66" y="256" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="end">110</text>
+  <line x1="69" y1="301" x2="74" y2="301" stroke="#475569" stroke-width="1"/>
+  <text x="66" y="305" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="end">82</text>
+  <line x1="69" y1="347" x2="74" y2="347" stroke="#475569" stroke-width="1"/>
+  <text x="66" y="351" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="end">55</text>
+  <line x1="69" y1="396" x2="74" y2="396" stroke="#475569" stroke-width="1"/>
+  <text x="66" y="400" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="end">27</text>
+  <line x1="69" y1="442" x2="74" y2="442" stroke="#475569" stroke-width="1"/>
+  <text x="66" y="446" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="end">0</text>
+  <line x1="84" y1="450" x2="84" y2="455" stroke="#475569" stroke-width="1"/>
+  <text x="84" y="469" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="middle">4</text>
+  <line x1="129" y1="450" x2="129" y2="455" stroke="#475569" stroke-width="1"/>
+  <text x="129" y="469" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="middle">24</text>
+  <line x1="183" y1="450" x2="183" y2="455" stroke="#475569" stroke-width="1"/>
+  <text x="183" y="469" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="middle">48</text>
+  <line x1="292" y1="450" x2="292" y2="455" stroke="#475569" stroke-width="1"/>
+  <text x="292" y="469" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="middle">96</text>
+  <line x1="510" y1="450" x2="510" y2="455" stroke="#475569" stroke-width="1"/>
+  <text x="510" y="469" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="middle">192</text>
+  <line x1="656" y1="450" x2="656" y2="455" stroke="#475569" stroke-width="1"/>
+  <text x="656" y="469" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="middle">256</text>
+  <text x="370" y="488" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#475569" text-anchor="middle" font-weight="bold">Evaluation Sequence Horizon T</text>
+  <line x1="111" y1="244" x2="111" y2="448" stroke="#6D28D9" stroke-width="2" stroke-dasharray="5 4"/>
+  <polyline points="84,270 93,270 102,270 111,270 129,270 147,270 183,270 220,270 292,270 365,270 510,270 656,270" fill="none" stroke="#059669" stroke-width="2"/>
+  <circle cx="84" cy="270" r="4" fill="#059669" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="93" cy="270" r="4" fill="#059669" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="102" cy="270" r="4" fill="#059669" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="111" cy="270" r="4" fill="#059669" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="129" cy="270" r="4" fill="#059669" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="147" cy="270" r="4" fill="#059669" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="183" cy="270" r="4" fill="#059669" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="220" cy="270" r="4" fill="#059669" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="292" cy="270" r="4" fill="#059669" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="365" cy="270" r="4" fill="#059669" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="510" cy="270" r="4" fill="#059669" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="656" cy="270" r="4" fill="#059669" stroke="#FFFFFF" stroke-width="1"/>
+  <polyline points="84,270 93,270 102,270 111,270 129,284 147,270 183,292 220,313 292,327 365,344 510,379 656,408" fill="none" stroke="#DC2626" stroke-width="2"/>
+  <circle cx="84" cy="270" r="4" fill="#DC2626" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="93" cy="270" r="4" fill="#DC2626" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="102" cy="270" r="4" fill="#DC2626" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="111" cy="270" r="4" fill="#DC2626" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="129" cy="284" r="4" fill="#DC2626" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="147" cy="270" r="4" fill="#DC2626" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="183" cy="292" r="4" fill="#DC2626" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="220" cy="313" r="4" fill="#DC2626" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="292" cy="327" r="4" fill="#DC2626" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="365" cy="344" r="4" fill="#DC2626" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="510" cy="379" r="4" fill="#DC2626" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="656" cy="408" r="4" fill="#DC2626" stroke="#FFFFFF" stroke-width="1"/>
+  <polyline points="84,270 93,270 102,270 111,270 129,270 147,278 183,278 220,301 292,304 365,309 510,373 656,361" fill="none" stroke="#D97706" stroke-width="2"/>
+  <circle cx="84" cy="270" r="4" fill="#D97706" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="93" cy="270" r="4" fill="#D97706" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="102" cy="270" r="4" fill="#D97706" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="111" cy="270" r="4" fill="#D97706" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="129" cy="270" r="4" fill="#D97706" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="147" cy="278" r="4" fill="#D97706" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="183" cy="278" r="4" fill="#D97706" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="220" cy="301" r="4" fill="#D97706" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="292" cy="304" r="4" fill="#D97706" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="365" cy="309" r="4" fill="#D97706" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="510" cy="373" r="4" fill="#D97706" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="656" cy="361" r="4" fill="#D97706" stroke="#FFFFFF" stroke-width="1"/>
+  <text x="123" y="258" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#6D28D9" text-anchor="start" font-weight="bold">Train Cap T=16</text>
+  <text x="510" y="258" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#059669" text-anchor="middle" font-weight="bold">100% Exact (T-&gt;inf)</text>
+  <text x="147" y="238" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#DC2626" text-anchor="start" font-weight="bold">100% (T=16)</text>
+  <line x1="649" y1="409" x2="641" y2="411" stroke="#DC2626" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="644" y="424" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#DC2626" text-anchor="end" font-weight="bold">20% (T=256)</text>
+  <rect x="708" y="98" width="676" height="408" rx="8" ry="8" fill="#FFFFFF" stroke="#CBD5F5" stroke-width="2"/>
+  <rect x="718" y="111" width="4" height="18" data-kind="bar" fill="#DC2626" stroke="none"/>
+  <text x="730" y="125" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#0F172A" text-anchor="start" font-weight="bold">B. TRAP_7 Contractive RNN Trajectory on w* = 1000000001</text>
+  <text x="730" y="144" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#475569" text-anchor="start">h_0=1, a_0=4/5, a_1=-4/5, b_1=-1/8: Passes All 1,022 Words &lt;= 9, Fails at Step 10</text>
+  <line x1="718" y1="154" x2="1374" y2="154" stroke="#D1D5DB" stroke-width="1"/>
+  <rect x="724" y="167" width="12" height="12" data-kind="bar" rx="2" ry="2" fill="#1B4FD8" stroke="none"/>
+  <text x="742" y="177" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#334155" text-anchor="start" font-weight="bold">Scaled Hidden State 1000 * h_t</text>
+  <text x="724" y="199" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#475569" text-anchor="start" font-weight="bold">Scaled State 1000 * h_t</text>
+  <line x1="782" y1="224" x2="782" y2="450" stroke="#475569" stroke-width="2"/>
+  <line x1="782" y1="450" x2="1358" y2="450" stroke="#475569" stroke-width="2"/>
+  <line x1="777" y1="232" x2="782" y2="232" stroke="#475569" stroke-width="1"/>
+  <text x="774" y="236" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="end">1150</text>
+  <line x1="777" y1="285" x2="782" y2="285" stroke="#475569" stroke-width="1"/>
+  <text x="774" y="289" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="end">600</text>
+  <line x1="777" y1="337" x2="782" y2="337" stroke="#475569" stroke-width="1"/>
+  <text x="774" y="341" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="end">50</text>
+  <line x1="777" y1="390" x2="782" y2="390" stroke="#475569" stroke-width="1"/>
+  <text x="774" y="394" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="end">-500</text>
+  <line x1="777" y1="442" x2="782" y2="442" stroke="#475569" stroke-width="1"/>
+  <text x="774" y="446" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="end">-1050</text>
+  <line x1="792" y1="450" x2="792" y2="455" stroke="#475569" stroke-width="1"/>
+  <text x="792" y="469" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="middle">0</text>
+  <line x1="903" y1="450" x2="903" y2="455" stroke="#475569" stroke-width="1"/>
+  <text x="903" y="469" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="middle">2</text>
+  <line x1="1014" y1="450" x2="1014" y2="455" stroke="#475569" stroke-width="1"/>
+  <text x="1014" y="469" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="middle">4</text>
+  <line x1="1125" y1="450" x2="1125" y2="455" stroke="#475569" stroke-width="1"/>
+  <text x="1125" y="469" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="middle">6</text>
+  <line x1="1236" y1="450" x2="1236" y2="455" stroke="#475569" stroke-width="1"/>
+  <text x="1236" y="469" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="middle">8</text>
+  <line x1="1348" y1="450" x2="1348" y2="455" stroke="#475569" stroke-width="1"/>
+  <text x="1348" y="469" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="middle">10</text>
+  <text x="1070" y="488" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#475569" text-anchor="middle" font-weight="bold">Prefix Step t along w* = 1000000001</text>
+  <line x1="784" y1="342" x2="1358" y2="342" stroke="#DC2626" stroke-width="1" stroke-dasharray="5 4"/>
+  <polyline points="792,247 847,431 903,413 958,399 1014,387 1070,378 1125,371 1181,365 1236,361 1292,357 1348,342" fill="none" stroke="#1B4FD8" stroke-width="2"/>
+  <circle cx="792" cy="247" r="4" fill="#1B4FD8" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="847" cy="431" r="4" fill="#1B4FD8" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="903" cy="413" r="4" fill="#1B4FD8" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="958" cy="399" r="4" fill="#1B4FD8" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="1014" cy="387" r="4" fill="#1B4FD8" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="1070" cy="378" r="4" fill="#1B4FD8" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="1125" cy="371" r="4" fill="#1B4FD8" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="1181" cy="365" r="4" fill="#1B4FD8" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="1236" cy="361" r="4" fill="#1B4FD8" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="1292" cy="357" r="4" fill="#1B4FD8" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="1348" cy="342" r="4" fill="#1B4FD8" stroke="#FFFFFF" stroke-width="1"/>
+  <text x="926" y="330" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#DC2626" text-anchor="middle" font-weight="bold">Readout Threshold h = 0</text>
+  <text x="804" y="251" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#1B4FD8" text-anchor="start" font-weight="bold">h_0=+1</text>
+  <line x1="854" y1="431" x2="878" y2="431" stroke="#1B4FD8" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="883" y="435" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#1B4FD8" text-anchor="start" font-weight="bold">t=1 (-37/40)</text>
+  <text x="1336" y="334" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#1B4FD8" text-anchor="end" font-weight="bold">t=10 (&lt;0 FAIL!)</text>
+  <rect x="16" y="522" width="1368" height="366" rx="8" ry="8" fill="#FFFFFF" stroke="#CBD5F5" stroke-width="2"/>
+  <rect x="26" y="535" width="4" height="18" data-kind="bar" fill="#6D28D9" stroke="none"/>
+  <text x="38" y="549" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#0F172A" text-anchor="start" font-weight="bold">C. Epistemic Comparison: Bounded-Sampling Angluin L* vs White-Box Product-BFS</text>
+  <text x="38" y="568" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#475569" text-anchor="start">Contractive Spectral Radius |lambda| = 4/5 &lt; 1 Triggers Immediate White-Box Finite-Memory Warning</text>
+  <line x1="26" y1="578" x2="1374" y2="578" stroke="#D1D5DB" stroke-width="1"/>
+  <rect x="30" y="588" width="280" height="86" rx="6" ry="6" fill="#F1F5F9" stroke="#D97706" stroke-width="2"/>
+  <text x="170" y="610" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#475569" text-anchor="middle" font-weight="bold">Words 1&lt;=|w|&lt;=9</text>
+  <text x="170" y="637" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="20" fill="#D97706" text-anchor="middle" font-weight="bold">1022 / 1022</text>
+  <text x="170" y="664" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#334155" text-anchor="middle">100% Short-Horizon Pass</text>
+  <rect x="30" y="686" width="280" height="86" rx="6" ry="6" fill="#F1F5F9" stroke="#DC2626" stroke-width="2"/>
+  <text x="170" y="708" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#475569" text-anchor="middle" font-weight="bold">Spectral Gate |lambda|</text>
+  <text x="170" y="735" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="20" fill="#DC2626" text-anchor="middle" font-weight="bold">4 / 5 &lt; 1</text>
+  <text x="170" y="762" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#334155" text-anchor="middle">Contractive Shortcut!</text>
+  <rect x="30" y="784" width="280" height="86" rx="6" ry="6" fill="#F1F5F9" stroke="#1B4FD8" stroke-width="2"/>
+  <text x="170" y="806" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#475569" text-anchor="middle" font-weight="bold">Exact h(1000000001)</text>
+  <text x="170" y="833" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="20" fill="#1B4FD8" text-anchor="middle" font-weight="bold">-66297/78125000</text>
+  <text x="170" y="860" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#334155" text-anchor="middle">Expected &gt;0 (Even Parity)</text>
+  <rect x="330" y="588" width="243" height="38" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="451" y="609" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#F8FAFC" text-anchor="middle" font-weight="bold">Verification Method</text>
+  <rect x="573" y="588" width="201" height="38" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="673" y="609" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#F8FAFC" text-anchor="middle" font-weight="bold">Oracle Access</text>
+  <rect x="774" y="588" width="192" height="38" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="870" y="609" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#F8FAFC" text-anchor="middle" font-weight="bold">Result on TRAP_7</text>
+  <rect x="966" y="588" width="159" height="38" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="1045" y="609" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#F8FAFC" text-anchor="middle" font-weight="bold">Soundness Regime</text>
+  <rect x="1125" y="588" width="245" height="38" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="1247" y="609" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#F8FAFC" text-anchor="middle" font-weight="bold">Failure Mode / Witness</text>
+  <rect x="330" y="626" width="243" height="38" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="451" y="647" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">Bounded Sampling L* (L&lt;=9)</text>
+  <rect x="573" y="626" width="201" height="38" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="673" y="647" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">Black-Box Queries</text>
+  <rect x="774" y="626" width="192" height="38" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="870" y="647" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">FALSE PASS (Z_2)</text>
+  <rect x="966" y="626" width="159" height="38" fill="#FFD8D8" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1045" y="647" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#B91C1C" text-anchor="middle" font-weight="bold">UNSOUND</text>
+  <rect x="1125" y="626" width="245" height="38" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1247" y="647" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">Misses len-10 1000000001</text>
+  <rect x="330" y="664" width="243" height="38" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="451" y="685" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">Random Rollout Testing</text>
+  <rect x="573" y="664" width="201" height="38" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="673" y="685" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">Empirical Monte Carlo</text>
+  <rect x="774" y="664" width="192" height="38" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="870" y="685" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">99.9% Apparent Acc</text>
+  <rect x="966" y="664" width="159" height="38" fill="#FFD8D8" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1045" y="685" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#B91C1C" text-anchor="middle" font-weight="bold">UNSOUND</text>
+  <rect x="1125" y="664" width="245" height="38" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1247" y="685" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">Exponentially rare 0^8 run</text>
+  <rect x="330" y="702" width="243" height="38" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="451" y="723" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">White-Box Spectral Gate</text>
+  <rect x="573" y="702" width="201" height="38" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="673" y="723" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">Exact A_sigma Eigen</text>
+  <rect x="774" y="702" width="192" height="38" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="870" y="723" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">FLAGS |lambda|=4/5&lt;1</text>
+  <rect x="966" y="702" width="159" height="38" fill="#DCFCDA" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1045" y="723" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#047857" text-anchor="middle" font-weight="bold">E1_UNCONDITIONAL</text>
+  <rect x="1125" y="702" width="245" height="38" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1247" y="723" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">Detects decaying memory</text>
+  <rect x="330" y="740" width="243" height="38" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="451" y="761" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">Length-Lex Product-BFS</text>
+  <rect x="573" y="740" width="201" height="38" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="673" y="761" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">Exact Q State Space</text>
+  <rect x="774" y="740" width="192" height="38" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="870" y="761" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">FALSIFIED at T=10</text>
+  <rect x="966" y="740" width="159" height="38" fill="#DCFCDA" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1045" y="761" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#047857" text-anchor="middle" font-weight="bold">E1_UNCONDITIONAL</text>
+  <rect x="1125" y="740" width="245" height="38" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1247" y="761" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">Unique min w*=1000000001</text>
+  <rect x="330" y="778" width="243" height="38" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="451" y="799" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">Parasitic W_b Audit</text>
+  <rect x="573" y="778" width="201" height="38" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="673" y="799" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">Affine Decomposition</text>
+  <rect x="774" y="778" width="192" height="38" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="870" y="799" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">Recovers A_5 / S_5</text>
+  <rect x="966" y="778" width="159" height="38" fill="#DCFCDA" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1045" y="799" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#047857" text-anchor="middle" font-weight="bold">E1_UNCONDITIONAL</text>
+  <rect x="1125" y="778" width="245" height="38" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1247" y="799" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">Strips W_b:=0 -&gt; T-&gt;inf</text>
+</svg>

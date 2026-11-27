@@ -1,0 +1,205 @@
+{
+  "schema_version": 1,
+  "generator": "simulator.grand_tournament",
+  "seed": 20261126,
+  "total_instances": 520,
+  "certified_exact_count": 265,
+  "falsified_counterexample_count": 230,
+  "open_budget_exceeded_count": 25,
+  "certificate_pass_count": 520,
+  "all_certificates_verified": true,
+  "total_elapsed_ms": 5528,
+  "family_breakdown": [
+    {
+      "family_id": "F1_CRYSTALLIZED_LLL",
+      "family_name": "Crystallized Noisy Rational Checkpoints",
+      "total": 120,
+      "certified_exact": 120,
+      "falsified_counterexample": 0,
+      "open_budget_exceeded": 0,
+      "verified_certificates": 120,
+      "elapsed_ms": 4062
+    },
+    {
+      "family_id": "F2_PARASITIC_WB",
+      "family_name": "Parasitic W_b Attractor & Stripped Recovery",
+      "total": 90,
+      "certified_exact": 45,
+      "falsified_counterexample": 45,
+      "open_budget_exceeded": 0,
+      "verified_certificates": 90,
+      "elapsed_ms": 658
+    },
+    {
+      "family_id": "F3_CONTRACTIVE_IMPOSTORS",
+      "family_name": "Contractive Recency-Shortcut Impostors",
+      "total": 90,
+      "certified_exact": 0,
+      "falsified_counterexample": 90,
+      "open_budget_exceeded": 0,
+      "verified_certificates": 90,
+      "elapsed_ms": 600
+    },
+    {
+      "family_id": "F4_DYADIC_ROPE_CLIFFS",
+      "family_name": "Dyadic bfloat16 & Rational RoPE Drift Cliffs",
+      "total": 70,
+      "certified_exact": 0,
+      "falsified_counterexample": 70,
+      "open_budget_exceeded": 0,
+      "verified_certificates": 70,
+      "elapsed_ms": 4
+    },
+    {
+      "family_id": "F5_SINGULAR_NILPOTENT_HNF",
+      "family_name": "Singular & Nilpotent Semigroup HNF Conjugation",
+      "total": 100,
+      "certified_exact": 100,
+      "falsified_counterexample": 0,
+      "open_budget_exceeded": 0,
+      "verified_certificates": 100,
+      "elapsed_ms": 152
+    },
+    {
+      "family_id": "F6_JORDAN_MORTALITY_BUDGET",
+      "family_name": "Jordan Growth, Mortality & Budget Guards",
+      "total": 50,
+      "certified_exact": 0,
+      "falsified_counterexample": 25,
+      "open_budget_exceeded": 25,
+      "verified_certificates": 50,
+      "elapsed_ms": 49
+    }
+  ],
+  "sample_witnesses": {
+    "family_1_lll_crystallized": [
+      {
+        "instance_id": "F1_086_2T_O4Q",
+        "group": "2T_O4Q",
+        "semigroup_size": 24,
+        "verdict": "CERTIFIED_EXACT",
+        "added_bits_per_step": 0
+      },
+      {
+        "instance_id": "F1_087_2T_O4Q",
+        "group": "2T_O4Q",
+        "semigroup_size": 24,
+        "verdict": "CERTIFIED_EXACT",
+        "added_bits_per_step": 0
+      }
+    ],
+    "family_2_parasitic_wb": [
+      {
+        "pair_index": 1,
+        "group": "A_5_GL4Z",
+        "unstripped_verdict": "FALSIFIED_COUNTEREXAMPLE",
+        "falsifier_word": [
+          "g3",
+          "g5"
+        ],
+        "falsifier_length": 2,
+        "stripped_verdict": "CERTIFIED_EXACT",
+        "recovered_monoid_size": 60
+      },
+      {
+        "pair_index": 2,
+        "group": "S_5_GL4Z",
+        "unstripped_verdict": "FALSIFIED_COUNTEREXAMPLE",
+        "falsifier_word": [
+          "id",
+          "id",
+          "id"
+        ],
+        "falsifier_length": 3,
+        "stripped_verdict": "CERTIFIED_EXACT",
+        "recovered_monoid_size": 120
+      }
+    ],
+    "family_3_contractive_impostors": [
+      {
+        "instance_id": "F3_001_TRAP7_PARITY_LEN10",
+        "shortest_falsifier": "1000000001",
+        "falsifier_length": 10,
+        "preceding_words_passed": 1535,
+        "falsifier_h_final": [
+          -66297,
+          78125000
+        ]
+      },
+      {
+        "instance_id": "F3_046_U2_IMPOSTOR",
+        "shortest_falsifier": "acc",
+        "falsifier_length": 3,
+        "preceding_words_passed": 20,
+        "falsifier_h_final": [
+          -1,
+          16
+        ]
+      }
+    ],
+    "family_4_dyadic_rope_cliffs": [
+      {
+        "instance_id": "F4_001_ROPE_2_1",
+        "hypotenuse_denom": 5,
+        "trace": [
+          6,
+          5
+        ],
+        "verdict": "FALSIFIED_COUNTEREXAMPLE"
+      },
+      {
+        "instance_id": "F4_036_BF16_HH_50_69",
+        "normal_u2": [
+          -50,
+          69,
+          0
+        ],
+        "norm_sq": 7261,
+        "trace": [
+          11783,
+          7261
+        ],
+        "voronoi_cliff_T_star": 252,
+        "verdict": "FALSIFIED_COUNTEREXAMPLE"
+      }
+    ],
+    "family_5_singular_hnf": [
+      {
+        "instance_id": "F5_001_U_2_Q3",
+        "semigroup": "U_2",
+        "conjugated_denom": 3,
+        "semigroup_size": 2,
+        "added_bits_per_step": 0,
+        "verdict": "CERTIFIED_EXACT"
+      },
+      {
+        "instance_id": "F5_086_Dyck_2_2_Q3",
+        "semigroup": "Dyck_2_2",
+        "conjugated_denom": 3,
+        "semigroup_size": 59,
+        "added_bits_per_step": 0,
+        "verdict": "CERTIFIED_EXACT"
+      }
+    ],
+    "family_6_jordan_mortality_budget": [
+      {
+        "instance_id": "F6_001_JORDAN_SHEAR_1",
+        "failure_mode": "jordan_growth",
+        "verdict": "FALSIFIED_COUNTEREXAMPLE"
+      },
+      {
+        "instance_id": "F6_016_MORTAL_LEN9_1",
+        "failure_mode": "mortal_zero",
+        "mortal_word": "YXYXXXYXY",
+        "mortal_length": 9,
+        "verdict": "FALSIFIED_COUNTEREXAMPLE"
+      },
+      {
+        "instance_id": "F6_026_BUDGET_CAP_30",
+        "budget_cap": 30,
+        "verdict": "OPEN_BUDGET_EXCEEDED",
+        "complexity_regime": "E3_BUDGET_GUARDED"
+      }
+    ]
+  }
+}

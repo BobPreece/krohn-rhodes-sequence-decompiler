@@ -1,0 +1,41 @@
+{
+  "model_type": "linear_rnn",
+  "name": "u2_flipflop",
+  "alphabet": [
+    "a",
+    "b"
+  ],
+  "h0": [
+    1,
+    0
+  ],
+  "generators_M": {
+    "a": [
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "b": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ]
+  },
+  "readout": {
+    "mode": "argmax",
+    "labels": [
+      1,
+      0
+    ]
+  }
+}

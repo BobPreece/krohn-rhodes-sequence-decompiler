@@ -1,0 +1,304 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900">
+  <rect x="0" y="0" width="1400" height="900" fill="#F8FAFC" stroke="none"/>
+  <rect x="16" y="12" width="1368" height="74" rx="8" ry="8" fill="#0F172A" stroke="#334155" stroke-width="2"/>
+  <line x1="28" y1="22" x2="28" y2="76" stroke="#DC2626" stroke-width="4"/>
+  <rect x="1204" y="32" width="164" height="34" rx="6" ry="6" fill="#1F2937" stroke="#DC2626" stroke-width="1"/>
+  <text x="1286" y="52" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#93C5FD" text-anchor="middle" font-weight="bold">TRAP_1 &amp; CLAIM A2</text>
+  <text x="42" y="42" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="20" fill="#F8FAFC" text-anchor="start" font-weight="bold">Fig 02 | 2-Layer AHAT Harmonic Denominator Explosion vs Tropical-RASP</text>
+  <text x="42" y="68" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#CBD5F5" text-anchor="start">TRAP_1 88-Bit / 116-Bit LCM Swell (y_T = H_T / T) vs 0-Bit Coupled Tropical Hilbert IVT</text>
+  <rect x="16" y="98" width="676" height="408" rx="8" ry="8" fill="#FFFFFF" stroke="#CBD5F5" stroke-width="2"/>
+  <rect x="26" y="111" width="4" height="18" data-kind="bar" fill="#DC2626" stroke="none"/>
+  <text x="38" y="125" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#0F172A" text-anchor="start" font-weight="bold">A. Exact Reduced Denominator Bits Across Horizon T = 1..80</text>
+  <text x="38" y="144" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#475569" text-anchor="start">AHAT Requires Theta(T) Prime-LCM Bits vs 0 Fractional Bits for Tropical-RASP</text>
+  <line x1="26" y1="154" x2="682" y2="154" stroke="#D1D5DB" stroke-width="1"/>
+  <rect x="32" y="167" width="12" height="12" data-kind="bar" rx="2" ry="2" fill="#DC2626" stroke="none"/>
+  <text x="50" y="177" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#334155" text-anchor="start" font-weight="bold">2-Layer AHAT Denom Bits</text>
+  <rect x="252" y="167" width="12" height="12" data-kind="bar" rx="2" ry="2" fill="#1B4FD8" stroke="none"/>
+  <text x="270" y="177" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#334155" text-anchor="start" font-weight="bold">C-RASP Counter Bits</text>
+  <rect x="440" y="167" width="12" height="12" data-kind="bar" rx="2" ry="2" fill="#059669" stroke="none"/>
+  <text x="458" y="177" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#334155" text-anchor="start" font-weight="bold">Tropical-RASP Frac Bits</text>
+  <text x="32" y="199" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#475569" text-anchor="start" font-weight="bold">Required Bit-Width</text>
+  <line x1="74" y1="224" x2="74" y2="450" stroke="#475569" stroke-width="2"/>
+  <line x1="74" y1="450" x2="666" y2="450" stroke="#475569" stroke-width="2"/>
+  <line x1="69" y1="232" x2="74" y2="232" stroke="#475569" stroke-width="1"/>
+  <text x="66" y="236" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="end">130</text>
+  <line x1="69" y1="286" x2="74" y2="286" stroke="#475569" stroke-width="1"/>
+  <text x="66" y="290" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="end">97</text>
+  <line x1="69" y1="337" x2="74" y2="337" stroke="#475569" stroke-width="1"/>
+  <text x="66" y="341" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="end">65</text>
+  <line x1="69" y1="391" x2="74" y2="391" stroke="#475569" stroke-width="1"/>
+  <text x="66" y="395" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="end">32</text>
+  <line x1="69" y1="442" x2="74" y2="442" stroke="#475569" stroke-width="1"/>
+  <text x="66" y="446" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="end">0</text>
+  <line x1="84" y1="450" x2="84" y2="455" stroke="#475569" stroke-width="1"/>
+  <text x="84" y="469" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="middle">1</text>
+  <line x1="120" y1="450" x2="120" y2="455" stroke="#475569" stroke-width="1"/>
+  <text x="120" y="469" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="middle">6</text>
+  <line x1="163" y1="450" x2="163" y2="455" stroke="#475569" stroke-width="1"/>
+  <text x="163" y="469" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="middle">12</text>
+  <line x1="221" y1="450" x2="221" y2="455" stroke="#475569" stroke-width="1"/>
+  <text x="221" y="469" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="middle">20</text>
+  <line x1="293" y1="450" x2="293" y2="455" stroke="#475569" stroke-width="1"/>
+  <text x="293" y="469" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="middle">30</text>
+  <line x1="366" y1="450" x2="366" y2="455" stroke="#475569" stroke-width="1"/>
+  <text x="366" y="469" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="middle">40</text>
+  <line x1="438" y1="450" x2="438" y2="455" stroke="#475569" stroke-width="1"/>
+  <text x="438" y="469" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="middle">50</text>
+  <line x1="511" y1="450" x2="511" y2="455" stroke="#475569" stroke-width="1"/>
+  <text x="511" y="469" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="middle">60</text>
+  <line x1="583" y1="450" x2="583" y2="455" stroke="#475569" stroke-width="1"/>
+  <text x="583" y="469" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="middle">70</text>
+  <line x1="656" y1="450" x2="656" y2="455" stroke="#475569" stroke-width="1"/>
+  <text x="656" y="469" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="middle">80</text>
+  <text x="370" y="488" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#475569" text-anchor="middle" font-weight="bold">Sequence Length T</text>
+  <polyline points="84,442 120,431 163,412 221,400 293,368 366,354 438,316 511,300 583,283 656,255" fill="none" stroke="#DC2626" stroke-width="2"/>
+  <circle cx="84" cy="442" r="4" fill="#DC2626" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="120" cy="431" r="4" fill="#DC2626" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="163" cy="412" r="4" fill="#DC2626" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="221" cy="400" r="4" fill="#DC2626" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="293" cy="368" r="4" fill="#DC2626" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="366" cy="354" r="4" fill="#DC2626" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="438" cy="316" r="4" fill="#DC2626" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="511" cy="300" r="4" fill="#DC2626" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="583" cy="283" r="4" fill="#DC2626" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="656" cy="255" r="4" fill="#DC2626" stroke="#FFFFFF" stroke-width="1"/>
+  <polyline points="84,441 120,438 163,436 221,434 293,434 366,433 438,433 511,433 583,431 656,431" fill="none" stroke="#1B4FD8" stroke-width="2"/>
+  <circle cx="84" cy="441" r="4" fill="#1B4FD8" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="120" cy="438" r="4" fill="#1B4FD8" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="163" cy="436" r="4" fill="#1B4FD8" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="221" cy="434" r="4" fill="#1B4FD8" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="293" cy="434" r="4" fill="#1B4FD8" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="366" cy="433" r="4" fill="#1B4FD8" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="438" cy="433" r="4" fill="#1B4FD8" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="511" cy="433" r="4" fill="#1B4FD8" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="583" cy="431" r="4" fill="#1B4FD8" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="656" cy="431" r="4" fill="#1B4FD8" stroke="#FFFFFF" stroke-width="1"/>
+  <polyline points="84,442 120,442 163,442 221,442 293,442 366,442 438,442 511,442 583,442 656,442" fill="none" stroke="#059669" stroke-width="2"/>
+  <circle cx="84" cy="442" r="4" fill="#059669" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="120" cy="442" r="4" fill="#059669" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="163" cy="442" r="4" fill="#059669" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="221" cy="442" r="4" fill="#059669" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="293" cy="442" r="4" fill="#059669" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="366" cy="442" r="4" fill="#059669" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="438" cy="442" r="4" fill="#059669" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="511" cy="442" r="4" fill="#059669" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="583" cy="442" r="4" fill="#059669" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="656" cy="442" r="4" fill="#059669" stroke="#FFFFFF" stroke-width="1"/>
+  <text x="163" y="394" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#DC2626" text-anchor="middle" font-weight="bold">19b (T=12)</text>
+  <text x="499" y="292" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#DC2626" text-anchor="end" font-weight="bold">88b (T=60)</text>
+  <text x="644" y="247" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#DC2626" text-anchor="end" font-weight="bold">116b (T=80)</text>
+  <line x1="511" y1="435" x2="511" y2="424" stroke="#059669" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="511" y="416" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#059669" text-anchor="middle" font-weight="bold">0 Frac Bits</text>
+  <rect x="708" y="98" width="676" height="408" rx="8" ry="8" fill="#FFFFFF" stroke="#CBD5F5" stroke-width="2"/>
+  <rect x="718" y="111" width="4" height="18" data-kind="bar" fill="#059669" stroke="none"/>
+  <text x="730" y="125" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#0F172A" text-anchor="start" font-weight="bold">B. Coupled Tropical Hilbert Modulo Gate (Discrete IVT)</text>
+  <text x="730" y="144" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#475569" text-anchor="start">Score c_i = max_{0&lt;=j&lt;=i} -|C_i - r - p*C_j| Hits 0 iff C_i == r (mod p)</text>
+  <line x1="718" y1="154" x2="1374" y2="154" stroke="#D1D5DB" stroke-width="1"/>
+  <rect x="724" y="167" width="12" height="12" data-kind="bar" rx="2" ry="2" fill="#059669" stroke="none"/>
+  <text x="742" y="177" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#334155" text-anchor="start" font-weight="bold">Mod p=3 Gate (r=0)</text>
+  <rect x="904" y="167" width="12" height="12" data-kind="bar" rx="2" ry="2" fill="#6D28D9" stroke="none"/>
+  <text x="922" y="177" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#334155" text-anchor="start" font-weight="bold">Mod p=5 Gate (r=0)</text>
+  <text x="724" y="199" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#475569" text-anchor="start" font-weight="bold">Tropical Hilbert Score c_i</text>
+  <line x1="758" y1="224" x2="758" y2="450" stroke="#475569" stroke-width="2"/>
+  <line x1="758" y1="450" x2="1358" y2="450" stroke="#475569" stroke-width="2"/>
+  <line x1="753" y1="232" x2="758" y2="232" stroke="#475569" stroke-width="1"/>
+  <text x="750" y="236" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="end">1</text>
+  <line x1="753" y1="302" x2="758" y2="302" stroke="#475569" stroke-width="1"/>
+  <text x="750" y="306" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="end">-1</text>
+  <line x1="753" y1="337" x2="758" y2="337" stroke="#475569" stroke-width="1"/>
+  <text x="750" y="341" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="end">-2</text>
+  <line x1="753" y1="407" x2="758" y2="407" stroke="#475569" stroke-width="1"/>
+  <text x="750" y="411" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="end">-4</text>
+  <line x1="753" y1="442" x2="758" y2="442" stroke="#475569" stroke-width="1"/>
+  <text x="750" y="446" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="end">-5</text>
+  <line x1="768" y1="450" x2="768" y2="455" stroke="#475569" stroke-width="1"/>
+  <text x="768" y="469" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="middle">1</text>
+  <line x1="850" y1="450" x2="850" y2="455" stroke="#475569" stroke-width="1"/>
+  <text x="850" y="469" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="middle">3</text>
+  <line x1="933" y1="450" x2="933" y2="455" stroke="#475569" stroke-width="1"/>
+  <text x="933" y="469" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="middle">5</text>
+  <line x1="1016" y1="450" x2="1016" y2="455" stroke="#475569" stroke-width="1"/>
+  <text x="1016" y="469" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="middle">7</text>
+  <line x1="1099" y1="450" x2="1099" y2="455" stroke="#475569" stroke-width="1"/>
+  <text x="1099" y="469" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="middle">9</text>
+  <line x1="1182" y1="450" x2="1182" y2="455" stroke="#475569" stroke-width="1"/>
+  <text x="1182" y="469" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="middle">11</text>
+  <line x1="1265" y1="450" x2="1265" y2="455" stroke="#475569" stroke-width="1"/>
+  <text x="1265" y="469" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="middle">13</text>
+  <line x1="1348" y1="450" x2="1348" y2="455" stroke="#475569" stroke-width="1"/>
+  <text x="1348" y="469" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="middle">15</text>
+  <text x="1058" y="488" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#475569" text-anchor="middle" font-weight="bold">Unary Prefix Step i (C_i = i)</text>
+  <line x1="760" y1="267" x2="1358" y2="267" stroke="#D97706" stroke-width="1" stroke-dasharray="5 4"/>
+  <polyline points="768,302 809,302 850,267 892,302 933,302 975,267 1016,302 1058,302 1099,267 1140,302 1182,302 1223,267 1265,302 1306,302 1348,267" fill="none" stroke="#059669" stroke-width="2"/>
+  <circle cx="768" cy="302" r="4" fill="#059669" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="809" cy="302" r="4" fill="#059669" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="850" cy="267" r="4" fill="#059669" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="892" cy="302" r="4" fill="#059669" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="933" cy="302" r="4" fill="#059669" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="975" cy="267" r="4" fill="#059669" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="1016" cy="302" r="4" fill="#059669" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="1058" cy="302" r="4" fill="#059669" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="1099" cy="267" r="4" fill="#059669" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="1140" cy="302" r="4" fill="#059669" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="1182" cy="302" r="4" fill="#059669" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="1223" cy="267" r="4" fill="#059669" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="1265" cy="302" r="4" fill="#059669" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="1306" cy="302" r="4" fill="#059669" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="1348" cy="267" r="4" fill="#059669" stroke="#FFFFFF" stroke-width="1"/>
+  <polyline points="768,302 809,337 850,337 892,302 933,267 975,302 1016,337 1058,337 1099,302 1140,267 1182,302 1223,337 1265,337 1306,302 1348,267" fill="none" stroke="#6D28D9" stroke-width="2"/>
+  <circle cx="768" cy="302" r="4" fill="#6D28D9" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="809" cy="337" r="4" fill="#6D28D9" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="850" cy="337" r="4" fill="#6D28D9" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="892" cy="302" r="4" fill="#6D28D9" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="933" cy="267" r="4" fill="#6D28D9" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="975" cy="302" r="4" fill="#6D28D9" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="1016" cy="337" r="4" fill="#6D28D9" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="1058" cy="337" r="4" fill="#6D28D9" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="1099" cy="302" r="4" fill="#6D28D9" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="1140" cy="267" r="4" fill="#6D28D9" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="1182" cy="302" r="4" fill="#6D28D9" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="1223" cy="337" r="4" fill="#6D28D9" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="1265" cy="337" r="4" fill="#6D28D9" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="1306" cy="302" r="4" fill="#6D28D9" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="1348" cy="267" r="4" fill="#6D28D9" stroke="#FFFFFF" stroke-width="1"/>
+  <text x="908" y="255" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#D97706" text-anchor="middle" font-weight="bold">Exact Match c_i = 0</text>
+  <line x1="843" y1="264" x2="837" y2="261" stroke="#059669" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="832" y="253" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#059669" text-anchor="end" font-weight="bold">T=3:0</text>
+  <text x="1099" y="255" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#059669" text-anchor="middle" font-weight="bold">T=9:0</text>
+  <text x="1336" y="259" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#059669" text-anchor="end" font-weight="bold">T=15:0</text>
+  <text x="933" y="231" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#6D28D9" text-anchor="middle" font-weight="bold">T=5:0</text>
+  <text x="1152" y="259" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#6D28D9" text-anchor="start" font-weight="bold">T=10:0</text>
+  <rect x="16" y="522" width="1368" height="366" rx="8" ry="8" fill="#FFFFFF" stroke="#CBD5F5" stroke-width="2"/>
+  <rect x="26" y="535" width="4" height="18" data-kind="bar" fill="#1B4FD8" stroke="none"/>
+  <text x="38" y="549" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#0F172A" text-anchor="start" font-weight="bold">C. Exact Rational Witness Comparison: TRAP_1 AHAT Swell vs Claim A2 Solvable Compilers</text>
+  <text x="38" y="568" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#475569" text-anchor="start">Every Prime p in (30, 60] = {31, 37, 41, 43, 47, 53, 59} Divides denom(H_60 / 60)</text>
+  <line x1="26" y1="578" x2="1374" y2="578" stroke="#D1D5DB" stroke-width="1"/>
+  <rect x="30" y="588" width="100" height="34" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="80" y="607" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#F8FAFC" text-anchor="middle" font-weight="bold">Horizon T</text>
+  <rect x="130" y="588" width="269" height="34" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="264" y="607" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#F8FAFC" text-anchor="middle" font-weight="bold">Exact y_T^(2) = H_T / T</text>
+  <rect x="399" y="588" width="150" height="34" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="474" y="607" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#F8FAFC" text-anchor="middle" font-weight="bold">AHAT Denom Bits</text>
+  <rect x="549" y="588" width="117" height="34" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="607" y="607" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#F8FAFC" text-anchor="middle" font-weight="bold">C-RASP Bits</text>
+  <rect x="666" y="588" width="144" height="34" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="738" y="607" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#F8FAFC" text-anchor="middle" font-weight="bold">Tropical Denom</text>
+  <rect x="30" y="622" width="100" height="34" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="80" y="641" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">T = 6</text>
+  <rect x="130" y="622" width="269" height="34" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="264" y="641" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">49 / 120</text>
+  <rect x="399" y="622" width="150" height="34" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="474" y="641" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">7 bits</text>
+  <rect x="549" y="622" width="117" height="34" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="607" y="641" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">3 bits</text>
+  <rect x="666" y="622" width="144" height="34" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="738" y="641" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">1 (0 bits)</text>
+  <rect x="30" y="656" width="100" height="34" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="80" y="675" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">T = 12</text>
+  <rect x="130" y="656" width="269" height="34" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="264" y="675" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">86021 / 332640</text>
+  <rect x="399" y="656" width="150" height="34" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="474" y="675" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">19 bits</text>
+  <rect x="549" y="656" width="117" height="34" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="607" y="675" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">4 bits</text>
+  <rect x="666" y="656" width="144" height="34" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="738" y="675" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">1 (0 bits)</text>
+  <rect x="30" y="690" width="100" height="34" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="80" y="709" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">T = 20</text>
+  <rect x="130" y="690" width="269" height="34" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="264" y="709" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">11167027 / 62078016</text>
+  <rect x="399" y="690" width="150" height="34" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="474" y="709" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">26 bits</text>
+  <rect x="549" y="690" width="117" height="34" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="607" y="709" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">5 bits</text>
+  <rect x="666" y="690" width="144" height="34" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="738" y="709" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">1 (0 bits)</text>
+  <rect x="30" y="724" width="100" height="34" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="80" y="743" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">T = 40</text>
+  <rect x="130" y="724" width="269" height="34" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="264" y="743" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">Exact Reduced Q Pair</text>
+  <rect x="399" y="724" width="150" height="34" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="474" y="743" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">55 bits</text>
+  <rect x="549" y="724" width="117" height="34" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="607" y="743" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">6 bits</text>
+  <rect x="666" y="724" width="144" height="34" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="738" y="743" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">1 (0 bits)</text>
+  <rect x="30" y="758" width="100" height="34" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="80" y="777" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">T = 60</text>
+  <rect x="130" y="758" width="269" height="34" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="264" y="777" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">Denom=193814243295544...</text>
+  <rect x="399" y="758" width="150" height="34" fill="#FFD8D8" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="474" y="777" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#B91C1C" text-anchor="middle" font-weight="bold">88 bits</text>
+  <rect x="549" y="758" width="117" height="34" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="607" y="777" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">6 bits</text>
+  <rect x="666" y="758" width="144" height="34" fill="#DCFCDA" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="738" y="777" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#047857" text-anchor="middle" font-weight="bold">1 (0 bits)</text>
+  <rect x="30" y="792" width="100" height="34" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="80" y="811" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">T = 80</text>
+  <rect x="130" y="792" width="269" height="34" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="264" y="811" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">Divisible by all primes &lt;= 80</text>
+  <rect x="399" y="792" width="150" height="34" fill="#FFD8D8" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="474" y="811" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#B91C1C" text-anchor="middle" font-weight="bold">116 bits</text>
+  <rect x="549" y="792" width="117" height="34" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="607" y="811" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">7 bits</text>
+  <rect x="666" y="792" width="144" height="34" fill="#DCFCDA" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="738" y="811" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#047857" text-anchor="middle" font-weight="bold">1 (0 bits)</text>
+  <rect x="830" y="588" width="264" height="86" rx="6" ry="6" fill="#F1F5F9" stroke="#DC2626" stroke-width="2"/>
+  <text x="962" y="610" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#475569" text-anchor="middle" font-weight="bold">TRAP_1 T=60 Denom</text>
+  <text x="962" y="637" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="20" fill="#DC2626" text-anchor="middle" font-weight="bold">88 bits</text>
+  <text x="962" y="664" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#334155" text-anchor="middle">7 Primes in (30,60]</text>
+  <rect x="1106" y="588" width="264" height="86" rx="6" ry="6" fill="#F1F5F9" stroke="#059669" stroke-width="2"/>
+  <text x="1238" y="610" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#475569" text-anchor="middle" font-weight="bold">Tropical Sol Compiler</text>
+  <text x="1238" y="637" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="20" fill="#059669" text-anchor="middle" font-weight="bold">0 bits</text>
+  <text x="1238" y="664" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#334155" text-anchor="middle">Max Denom = 1 (T&lt;=80)</text>
+  <rect x="830" y="688" width="180" height="30" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="920" y="705" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#F8FAFC" text-anchor="middle" font-weight="bold">Solvable Target</text>
+  <rect x="1010" y="688" width="69" height="30" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="1044" y="705" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#F8FAFC" text-anchor="middle" font-weight="bold">|G|</text>
+  <rect x="1079" y="688" width="79" height="30" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="1118" y="705" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#F8FAFC" text-anchor="middle" font-weight="bold">Max T</text>
+  <rect x="1158" y="688" width="130" height="30" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="1223" y="705" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#F8FAFC" text-anchor="middle" font-weight="bold">Mismatches</text>
+  <rect x="1288" y="688" width="82" height="30" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="1329" y="705" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#F8FAFC" text-anchor="middle" font-weight="bold">Denom</text>
+  <rect x="830" y="718" width="180" height="30" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="920" y="735" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">Z_2, Z_5</text>
+  <rect x="1010" y="718" width="69" height="30" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1044" y="735" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">2, 5</text>
+  <rect x="1079" y="718" width="79" height="30" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1118" y="735" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">80</text>
+  <rect x="1158" y="718" width="130" height="30" fill="#DCFCDA" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1223" y="735" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#047857" text-anchor="middle" font-weight="bold">0</text>
+  <rect x="1288" y="718" width="82" height="30" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1329" y="735" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">1</text>
+  <rect x="830" y="748" width="180" height="30" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="920" y="765" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">D_4, Q_8</text>
+  <rect x="1010" y="748" width="69" height="30" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1044" y="765" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">8, 8</text>
+  <rect x="1079" y="748" width="79" height="30" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1118" y="765" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">80</text>
+  <rect x="1158" y="748" width="130" height="30" fill="#DCFCDA" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1223" y="765" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#047857" text-anchor="middle" font-weight="bold">0</text>
+  <rect x="1288" y="748" width="82" height="30" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1329" y="765" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">1</text>
+  <rect x="830" y="778" width="180" height="30" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="920" y="795" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">A_4 (2-Stage)</text>
+  <rect x="1010" y="778" width="69" height="30" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1044" y="795" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">12</text>
+  <rect x="1079" y="778" width="79" height="30" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1118" y="795" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">80</text>
+  <rect x="1158" y="778" width="130" height="30" fill="#DCFCDA" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1223" y="795" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#047857" text-anchor="middle" font-weight="bold">0</text>
+  <rect x="1288" y="778" width="82" height="30" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1329" y="795" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">1</text>
+  <rect x="830" y="808" width="180" height="30" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="920" y="825" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">T_3 (3-Stage)</text>
+  <rect x="1010" y="808" width="69" height="30" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1044" y="825" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">27</text>
+  <rect x="1079" y="808" width="79" height="30" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1118" y="825" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">80</text>
+  <rect x="1158" y="808" width="130" height="30" fill="#DCFCDA" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1223" y="825" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#047857" text-anchor="middle" font-weight="bold">0</text>
+  <rect x="1288" y="808" width="82" height="30" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1329" y="825" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">1</text>
+</svg>

@@ -1,0 +1,306 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900">
+  <rect x="0" y="0" width="1400" height="900" fill="#F8FAFC" stroke="none"/>
+  <rect x="16" y="12" width="1368" height="74" rx="8" ry="8" fill="#0F172A" stroke="#334155" stroke-width="2"/>
+  <line x1="28" y1="22" x2="28" y2="76" stroke="#3B82F6" stroke-width="4"/>
+  <rect x="1204" y="32" width="164" height="34" rx="6" ry="6" fill="#1F2937" stroke="#3B82F6" stroke-width="1"/>
+  <text x="1286" y="52" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#93C5FD" text-anchor="middle" font-weight="bold">CLAIMS A2, B1, B2</text>
+  <text x="42" y="42" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="20" fill="#F8FAFC" text-anchor="start" font-weight="bold">Fig 01 | Six-Tier Krohn-Rhodes Sequence Hierarchy &amp; Architectural Boundaries</text>
+  <text x="42" y="68" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#CBD5F5" text-anchor="start">Canonical Word-Order Monoids (M_x &lt;&gt; M_y := M_y M_x), Pseudovarieties &amp; Circuit Regimes</text>
+  <rect x="16" y="98" width="584" height="790" rx="8" ry="8" fill="#FFFFFF" stroke="#CBD5F5" stroke-width="2"/>
+  <rect x="26" y="111" width="4" height="18" data-kind="bar" fill="#1B4FD8" stroke="none"/>
+  <text x="38" y="125" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#0F172A" text-anchor="start" font-weight="bold">A. Six-Tier Regular Hierarchy (Strict Inclusions)</text>
+  <text x="38" y="144" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#475569" text-anchor="start">From R-Trivial Prefix Counters to Non-Solvable NC^1 Group Cores</text>
+  <line x1="26" y1="154" x2="590" y2="154" stroke="#D1D5DB" stroke-width="1"/>
+  <rect x="36" y="170" width="544" height="84" rx="6" ry="6" fill="#D8F3FC" stroke="#0284C7" stroke-width="2"/>
+  <text x="308" y="202" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#0F172A" text-anchor="middle" font-weight="bold">Tier 1: Rtrv (|R|=1, R-Trivial)</text>
+  <text x="308" y="230" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#334155" text-anchor="middle">Depth-1 NoPE C-RASP | Prefix Thresholds</text>
+  <line x1="308" y1="257" x2="308" y2="276" stroke="#0284C7" stroke-width="2"/>
+  <polygon points="308,283 304,276 312,276" fill="#0284C7" stroke="none"/>
+  <text x="322" y="274" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#475569" text-anchor="start">subsetneq</text>
+  <rect x="36" y="286" width="544" height="84" rx="6" ry="6" fill="#DCF0FF" stroke="#1B4FD8" stroke-width="2"/>
+  <text x="308" y="318" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#0F172A" text-anchor="middle" font-weight="bold">Tier 2: wpc(Dyck) subsetneq R^omega</text>
+  <text x="308" y="346" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#334155" text-anchor="middle">Depth-2 NoPE C-RASP | Dyck_{2,1}(11), Dyck_{2,2}(60)</text>
+  <line x1="308" y1="373" x2="308" y2="392" stroke="#1B4FD8" stroke-width="2"/>
+  <polygon points="308,399 304,392 312,392" fill="#1B4FD8" stroke="none"/>
+  <text x="322" y="390" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#475569" text-anchor="start">subsetneq</text>
+  <rect x="36" y="402" width="544" height="84" rx="6" ry="6" fill="#F4DBFF" stroke="#6D28D9" stroke-width="2"/>
+  <text x="308" y="434" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#0F172A" text-anchor="middle" font-weight="bold">Tier 3: DA = R^omega (&lt;=1 Idem per R-Class)</text>
+  <text x="308" y="462" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#334155" text-anchor="middle">Parikh Barrier det=1 | M((ab+bba)*) |M|=26</text>
+  <line x1="308" y1="489" x2="308" y2="508" stroke="#6D28D9" stroke-width="2"/>
+  <polygon points="308,515 304,508 312,508" fill="#6D28D9" stroke="none"/>
+  <text x="322" y="506" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#475569" text-anchor="start">subsetneq</text>
+  <rect x="36" y="518" width="544" height="84" rx="6" ry="6" fill="#FFF9DB" stroke="#D97706" stroke-width="2"/>
+  <text x="308" y="550" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#0F172A" text-anchor="middle" font-weight="bold">Tier 4: Aperiodic A (|H|=1, Star-Free / LTL)</text>
+  <text x="308" y="578" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#334155" text-anchor="middle">NoPE C-RASP + SeparablePrefixMax | U_2(3), D_1(6)</text>
+  <line x1="308" y1="605" x2="308" y2="624" stroke="#D97706" stroke-width="2"/>
+  <polygon points="308,631 304,624 312,624" fill="#D97706" stroke="none"/>
+  <text x="322" y="622" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#475569" text-anchor="start">subsetneq</text>
+  <rect x="36" y="634" width="544" height="84" rx="6" ry="6" fill="#DCFCDA" stroke="#059669" stroke-width="2"/>
+  <text x="308" y="666" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#0F172A" text-anchor="middle" font-weight="bold">Tier 5: Solvable Monoids Sol (Solvable H_e)</text>
+  <text x="308" y="694" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#334155" text-anchor="middle">Coupled Tropical Hilbert (0 Denom Bits) | Z_5..T_3(27)</text>
+  <line x1="308" y1="721" x2="308" y2="740" stroke="#059669" stroke-width="2"/>
+  <polygon points="308,747 304,740 312,740" fill="#059669" stroke="none"/>
+  <text x="322" y="738" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#475569" text-anchor="start">subsetneq</text>
+  <rect x="36" y="750" width="544" height="84" rx="6" ry="6" fill="#FFD8D8" stroke="#DC2626" stroke-width="2"/>
+  <text x="308" y="782" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#0F172A" text-anchor="middle" font-weight="bold">Tier 6: General Finite Fin \ Sol (NC^1 Core)</text>
+  <text x="308" y="810" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#334155" text-anchor="middle">Linear / Householder / GL_4(Z) | A_5(60), S_5(120) [E2]</text>
+  <rect x="616" y="98" width="768" height="494" rx="8" ry="8" fill="#FFFFFF" stroke="#CBD5F5" stroke-width="2"/>
+  <rect x="626" y="111" width="4" height="18" data-kind="bar" fill="#6D28D9" stroke="none"/>
+  <text x="638" y="125" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#0F172A" text-anchor="start" font-weight="bold">B. Master 13-Monoid Separation Witness Table</text>
+  <text x="638" y="144" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#475569" text-anchor="start">Exact Syntactic Cardinality |M|, Pseudovariety Membership &amp; Complexity Regime</text>
+  <line x1="626" y1="154" x2="1374" y2="154" stroke="#D1D5DB" stroke-width="1"/>
+  <rect x="630" y="164" width="173" height="28" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="716" y="180" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#F8FAFC" text-anchor="middle" font-weight="bold">Monoid</text>
+  <rect x="803" y="164" width="73" height="28" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="839" y="180" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#F8FAFC" text-anchor="middle" font-weight="bold">|M|</text>
+  <rect x="876" y="164" width="73" height="28" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="912" y="180" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#F8FAFC" text-anchor="middle" font-weight="bold">R^w</text>
+  <rect x="949" y="164" width="86" height="28" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="992" y="180" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#F8FAFC" text-anchor="middle" font-weight="bold">Aper</text>
+  <rect x="1035" y="164" width="86" height="28" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="1078" y="180" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#F8FAFC" text-anchor="middle" font-weight="bold">Solv</text>
+  <rect x="1121" y="164" width="136" height="28" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="1189" y="180" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#F8FAFC" text-anchor="middle" font-weight="bold">Tier</text>
+  <rect x="1257" y="164" width="113" height="28" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="1313" y="180" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#F8FAFC" text-anchor="middle" font-weight="bold">Regime</text>
+  <rect x="630" y="192" width="173" height="28" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="716" y="208" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">U_2</text>
+  <rect x="803" y="192" width="73" height="28" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="839" y="208" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">3</text>
+  <rect x="876" y="192" width="73" height="28" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="912" y="208" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">No</text>
+  <rect x="949" y="192" width="86" height="28" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="992" y="208" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">Yes</text>
+  <rect x="1035" y="192" width="86" height="28" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1078" y="208" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">Yes</text>
+  <rect x="1121" y="192" width="136" height="28" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1189" y="208" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">T4: A</text>
+  <rect x="1257" y="192" width="113" height="28" fill="#DCFCDA" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1313" y="208" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#047857" text-anchor="middle" font-weight="bold">E1</text>
+  <rect x="630" y="220" width="173" height="28" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="716" y="236" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">D_1 = (ab)*</text>
+  <rect x="803" y="220" width="73" height="28" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="839" y="236" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">6</text>
+  <rect x="876" y="220" width="73" height="28" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="912" y="236" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">No</text>
+  <rect x="949" y="220" width="86" height="28" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="992" y="236" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">Yes</text>
+  <rect x="1035" y="220" width="86" height="28" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1078" y="236" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">Yes</text>
+  <rect x="1121" y="220" width="136" height="28" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1189" y="236" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">T4: A</text>
+  <rect x="1257" y="220" width="113" height="28" fill="#DCFCDA" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1313" y="236" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#047857" text-anchor="middle" font-weight="bold">E1</text>
+  <rect x="630" y="248" width="173" height="28" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="716" y="264" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">Dyck_{2,1}</text>
+  <rect x="803" y="248" width="73" height="28" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="839" y="264" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">11</text>
+  <rect x="876" y="248" width="73" height="28" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="912" y="264" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">Yes</text>
+  <rect x="949" y="248" width="86" height="28" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="992" y="264" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">Yes</text>
+  <rect x="1035" y="248" width="86" height="28" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1078" y="264" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">Yes</text>
+  <rect x="1121" y="248" width="136" height="28" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1189" y="264" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">T2: Dyck</text>
+  <rect x="1257" y="248" width="113" height="28" fill="#DCFCDA" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1313" y="264" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#047857" text-anchor="middle" font-weight="bold">E1</text>
+  <rect x="630" y="276" width="173" height="28" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="716" y="292" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">Dyck_{2,2}</text>
+  <rect x="803" y="276" width="73" height="28" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="839" y="292" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">60</text>
+  <rect x="876" y="276" width="73" height="28" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="912" y="292" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">Yes</text>
+  <rect x="949" y="276" width="86" height="28" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="992" y="292" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">Yes</text>
+  <rect x="1035" y="276" width="86" height="28" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1078" y="292" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">Yes</text>
+  <rect x="1121" y="276" width="136" height="28" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1189" y="292" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">T2: Dyck</text>
+  <rect x="1257" y="276" width="113" height="28" fill="#DCFCDA" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1313" y="292" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#047857" text-anchor="middle" font-weight="bold">E1</text>
+  <rect x="630" y="304" width="173" height="28" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="716" y="320" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">(ab+bba)*</text>
+  <rect x="803" y="304" width="73" height="28" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="839" y="320" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">26</text>
+  <rect x="876" y="304" width="73" height="28" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="912" y="320" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">Yes</text>
+  <rect x="949" y="304" width="86" height="28" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="992" y="320" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">Yes</text>
+  <rect x="1035" y="304" width="86" height="28" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1078" y="320" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">Yes</text>
+  <rect x="1121" y="304" width="136" height="28" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1189" y="320" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">T3: R^w</text>
+  <rect x="1257" y="304" width="113" height="28" fill="#DCFCDA" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1313" y="320" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#047857" text-anchor="middle" font-weight="bold">E1</text>
+  <rect x="630" y="332" width="173" height="28" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="716" y="348" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">(ab+aabb)*</text>
+  <rect x="803" y="332" width="73" height="28" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="839" y="348" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">21</text>
+  <rect x="876" y="332" width="73" height="28" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="912" y="348" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">No</text>
+  <rect x="949" y="332" width="86" height="28" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="992" y="348" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">Yes</text>
+  <rect x="1035" y="332" width="86" height="28" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1078" y="348" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">Yes</text>
+  <rect x="1121" y="332" width="136" height="28" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1189" y="348" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">T4: A</text>
+  <rect x="1257" y="332" width="113" height="28" fill="#DCFCDA" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1313" y="348" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#047857" text-anchor="middle" font-weight="bold">E1</text>
+  <rect x="630" y="360" width="173" height="28" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="716" y="376" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">Z_5</text>
+  <rect x="803" y="360" width="73" height="28" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="839" y="376" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">5</text>
+  <rect x="876" y="360" width="73" height="28" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="912" y="376" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">No</text>
+  <rect x="949" y="360" width="86" height="28" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="992" y="376" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">No</text>
+  <rect x="1035" y="360" width="86" height="28" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1078" y="376" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">Yes</text>
+  <rect x="1121" y="360" width="136" height="28" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1189" y="376" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">T5: Sol</text>
+  <rect x="1257" y="360" width="113" height="28" fill="#DCFCDA" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1313" y="376" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#047857" text-anchor="middle" font-weight="bold">E1</text>
+  <rect x="630" y="388" width="173" height="28" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="716" y="404" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">D_4</text>
+  <rect x="803" y="388" width="73" height="28" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="839" y="404" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">8</text>
+  <rect x="876" y="388" width="73" height="28" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="912" y="404" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">No</text>
+  <rect x="949" y="388" width="86" height="28" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="992" y="404" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">No</text>
+  <rect x="1035" y="388" width="86" height="28" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1078" y="404" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">Yes</text>
+  <rect x="1121" y="388" width="136" height="28" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1189" y="404" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">T5: Sol</text>
+  <rect x="1257" y="388" width="113" height="28" fill="#DCFCDA" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1313" y="404" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#047857" text-anchor="middle" font-weight="bold">E1</text>
+  <rect x="630" y="416" width="173" height="28" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="716" y="432" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">Q_8</text>
+  <rect x="803" y="416" width="73" height="28" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="839" y="432" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">8</text>
+  <rect x="876" y="416" width="73" height="28" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="912" y="432" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">No</text>
+  <rect x="949" y="416" width="86" height="28" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="992" y="432" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">No</text>
+  <rect x="1035" y="416" width="86" height="28" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1078" y="432" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">Yes</text>
+  <rect x="1121" y="416" width="136" height="28" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1189" y="432" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">T5: Sol</text>
+  <rect x="1257" y="416" width="113" height="28" fill="#DCFCDA" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1313" y="432" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#047857" text-anchor="middle" font-weight="bold">E1</text>
+  <rect x="630" y="444" width="173" height="28" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="716" y="460" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">A_4</text>
+  <rect x="803" y="444" width="73" height="28" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="839" y="460" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">12</text>
+  <rect x="876" y="444" width="73" height="28" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="912" y="460" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">No</text>
+  <rect x="949" y="444" width="86" height="28" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="992" y="460" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">No</text>
+  <rect x="1035" y="444" width="86" height="28" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1078" y="460" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">Yes</text>
+  <rect x="1121" y="444" width="136" height="28" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1189" y="460" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">T5: Sol</text>
+  <rect x="1257" y="444" width="113" height="28" fill="#DCFCDA" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1313" y="460" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#047857" text-anchor="middle" font-weight="bold">E1</text>
+  <rect x="630" y="472" width="173" height="28" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="716" y="488" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">T_3</text>
+  <rect x="803" y="472" width="73" height="28" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="839" y="488" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">27</text>
+  <rect x="876" y="472" width="73" height="28" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="912" y="488" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">No</text>
+  <rect x="949" y="472" width="86" height="28" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="992" y="488" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">No</text>
+  <rect x="1035" y="472" width="86" height="28" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1078" y="488" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">Yes</text>
+  <rect x="1121" y="472" width="136" height="28" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1189" y="488" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">T5: Sol</text>
+  <rect x="1257" y="472" width="113" height="28" fill="#DCFCDA" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1313" y="488" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#047857" text-anchor="middle" font-weight="bold">E1</text>
+  <rect x="630" y="500" width="173" height="28" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="716" y="516" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">A_5</text>
+  <rect x="803" y="500" width="73" height="28" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="839" y="516" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">60</text>
+  <rect x="876" y="500" width="73" height="28" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="912" y="516" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">No</text>
+  <rect x="949" y="500" width="86" height="28" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="992" y="516" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">No</text>
+  <rect x="1035" y="500" width="86" height="28" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1078" y="516" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">No</text>
+  <rect x="1121" y="500" width="136" height="28" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1189" y="516" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">T6: Fin</text>
+  <rect x="1257" y="500" width="113" height="28" fill="#FDDF8A" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1313" y="516" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#B45309" text-anchor="middle" font-weight="bold">E2</text>
+  <rect x="630" y="528" width="173" height="28" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="716" y="544" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">S_5</text>
+  <rect x="803" y="528" width="73" height="28" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="839" y="544" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">120</text>
+  <rect x="876" y="528" width="73" height="28" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="912" y="544" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">No</text>
+  <rect x="949" y="528" width="86" height="28" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="992" y="544" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">No</text>
+  <rect x="1035" y="528" width="86" height="28" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1078" y="544" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">No</text>
+  <rect x="1121" y="528" width="136" height="28" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1189" y="544" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">T6: Fin</text>
+  <rect x="1257" y="528" width="113" height="28" fill="#FDDF8A" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1313" y="544" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#B45309" text-anchor="middle" font-weight="bold">E2</text>
+  <rect x="616" y="606" width="768" height="282" rx="8" ry="8" fill="#FFFFFF" stroke="#CBD5F5" stroke-width="2"/>
+  <rect x="626" y="619" width="4" height="18" data-kind="bar" fill="#059669" stroke="none"/>
+  <text x="638" y="633" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#0F172A" text-anchor="start" font-weight="bold">C. Syntactic Monoid Cardinalities |M| Across Witness Classes</text>
+  <line x1="626" y1="645" x2="1374" y2="645" stroke="#D1D5DB" stroke-width="1"/>
+  <rect x="632" y="658" width="12" height="12" data-kind="bar" rx="2" ry="2" fill="#1B4FD8" stroke="none"/>
+  <text x="650" y="668" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#334155" text-anchor="start" font-weight="bold">Syntactic Monoid Size |M|</text>
+  <line x1="674" y1="695" x2="674" y2="848" stroke="#475569" stroke-width="2"/>
+  <line x1="674" y1="848" x2="1362" y2="848" stroke="#475569" stroke-width="2"/>
+  <line x1="669" y1="699" x2="674" y2="699" stroke="#475569" stroke-width="1"/>
+  <text x="666" y="703" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="end">135</text>
+  <line x1="669" y1="739" x2="674" y2="739" stroke="#475569" stroke-width="1"/>
+  <text x="666" y="743" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="end">99</text>
+  <line x1="669" y1="776" x2="674" y2="776" stroke="#475569" stroke-width="1"/>
+  <text x="666" y="780" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="end">66</text>
+  <line x1="669" y1="812" x2="674" y2="812" stroke="#475569" stroke-width="1"/>
+  <text x="666" y="816" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="end">33</text>
+  <line x1="669" y1="848" x2="674" y2="848" stroke="#475569" stroke-width="1"/>
+  <text x="666" y="852" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="end">0</text>
+  <line x1="717" y1="848" x2="717" y2="852" stroke="#475569" stroke-width="1"/>
+  <text x="717" y="866" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#334155" text-anchor="middle">U_2</text>
+  <rect x="694" y="845" width="46" height="3" data-kind="bar" fill="#1B4FD8" stroke="none"/>
+  <line x1="784" y1="848" x2="784" y2="852" stroke="#475569" stroke-width="1"/>
+  <text x="784" y="866" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#334155" text-anchor="middle">D_1</text>
+  <rect x="761" y="842" width="46" height="6" data-kind="bar" fill="#1B4FD8" stroke="none"/>
+  <line x1="851" y1="848" x2="851" y2="852" stroke="#475569" stroke-width="1"/>
+  <text x="851" y="866" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#334155" text-anchor="middle">Q_8</text>
+  <rect x="828" y="840" width="46" height="8" data-kind="bar" fill="#1B4FD8" stroke="none"/>
+  <line x1="918" y1="848" x2="918" y2="852" stroke="#475569" stroke-width="1"/>
+  <text x="918" y="866" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#334155" text-anchor="middle">Dy21</text>
+  <rect x="895" y="836" width="46" height="12" data-kind="bar" fill="#1B4FD8" stroke="none"/>
+  <line x1="985" y1="848" x2="985" y2="852" stroke="#475569" stroke-width="1"/>
+  <text x="985" y="866" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#334155" text-anchor="middle">A_4</text>
+  <rect x="962" y="835" width="46" height="13" data-kind="bar" fill="#1B4FD8" stroke="none"/>
+  <line x1="1052" y1="848" x2="1052" y2="852" stroke="#475569" stroke-width="1"/>
+  <text x="1052" y="866" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#334155" text-anchor="middle">abba</text>
+  <rect x="1029" y="820" width="46" height="28" data-kind="bar" fill="#1B4FD8" stroke="none"/>
+  <line x1="1119" y1="848" x2="1119" y2="852" stroke="#475569" stroke-width="1"/>
+  <text x="1119" y="866" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#334155" text-anchor="middle">T_3</text>
+  <rect x="1096" y="819" width="46" height="29" data-kind="bar" fill="#1B4FD8" stroke="none"/>
+  <line x1="1186" y1="848" x2="1186" y2="852" stroke="#475569" stroke-width="1"/>
+  <text x="1186" y="866" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#334155" text-anchor="middle">Dy22</text>
+  <rect x="1163" y="782" width="46" height="66" data-kind="bar" fill="#1B4FD8" stroke="none"/>
+  <line x1="1253" y1="848" x2="1253" y2="852" stroke="#475569" stroke-width="1"/>
+  <text x="1253" y="866" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#334155" text-anchor="middle">A_5</text>
+  <rect x="1230" y="782" width="46" height="66" data-kind="bar" fill="#1B4FD8" stroke="none"/>
+  <line x1="1320" y1="848" x2="1320" y2="852" stroke="#475569" stroke-width="1"/>
+  <text x="1320" y="866" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#334155" text-anchor="middle">S_5</text>
+  <rect x="1297" y="716" width="46" height="132" data-kind="bar" fill="#1B4FD8" stroke="none"/>
+  <text x="717" y="839" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#1B4FD8" text-anchor="middle" font-weight="bold">3</text>
+  <text x="784" y="836" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#1B4FD8" text-anchor="middle" font-weight="bold">6</text>
+  <text x="851" y="834" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#1B4FD8" text-anchor="middle" font-weight="bold">8</text>
+  <text x="918" y="830" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#1B4FD8" text-anchor="middle" font-weight="bold">11</text>
+  <text x="985" y="829" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#1B4FD8" text-anchor="middle" font-weight="bold">12</text>
+  <text x="1052" y="814" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#1B4FD8" text-anchor="middle" font-weight="bold">26</text>
+  <text x="1119" y="813" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#1B4FD8" text-anchor="middle" font-weight="bold">27</text>
+  <text x="1186" y="776" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#1B4FD8" text-anchor="middle" font-weight="bold">60</text>
+  <text x="1253" y="776" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#1B4FD8" text-anchor="middle" font-weight="bold">60</text>
+  <text x="1320" y="710" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#1B4FD8" text-anchor="middle" font-weight="bold">120</text>
+</svg>

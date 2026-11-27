@@ -1,0 +1,199 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900">
+  <rect x="0" y="0" width="1400" height="900" fill="#F8FAFC" stroke="none"/>
+  <rect x="16" y="12" width="1368" height="74" rx="8" ry="8" fill="#0F172A" stroke="#334155" stroke-width="2"/>
+  <line x1="28" y1="22" x2="28" y2="76" stroke="#DC2626" stroke-width="4"/>
+  <rect x="1204" y="32" width="164" height="34" rx="6" ry="6" fill="#1F2937" stroke="#DC2626" stroke-width="1"/>
+  <text x="1286" y="52" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#93C5FD" text-anchor="middle" font-weight="bold">TRAP_8 &amp; CLAIM D1</text>
+  <text x="42" y="42" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="20" fill="#F8FAFC" text-anchor="start" font-weight="bold">Fig 07 | Exact Integer IEEE-754 Horizon Cliffs &amp; d=3 A_5 Voronoi Exit</text>
+  <text x="42" y="68" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#CBD5F5" text-anchor="start">TRAP_8 Degree-5 Chebyshev Bisector S_5(X_T, Y_T) Crossing 0 at Exact Step T* = 252 (0 Floats)</text>
+  <rect x="16" y="98" width="676" height="408" rx="8" ry="8" fill="#FFFFFF" stroke="#CBD5F5" stroke-width="2"/>
+  <rect x="26" y="111" width="4" height="18" data-kind="bar" fill="#DC2626" stroke="none"/>
+  <text x="38" y="125" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#0F172A" text-anchor="start" font-weight="bold">A. Exact Chebyshev Bisector S_5(X_T, Y_T) / 7261^(5T) (Permille)</text>
+  <text x="38" y="144" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#475569" text-anchor="start">u_2 = (-50, 69, 0), ||u_2||^2 = 7261: Negative for 1&lt;=T&lt;=251, Exits Sector at T*=252</text>
+  <line x1="26" y1="154" x2="682" y2="154" stroke="#D1D5DB" stroke-width="1"/>
+  <rect x="32" y="167" width="12" height="12" data-kind="bar" rx="2" ry="2" fill="#1B4FD8" stroke="none"/>
+  <text x="50" y="177" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#334155" text-anchor="start" font-weight="bold">1000 * S_5 / 7261^(5T)</text>
+  <text x="32" y="199" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#475569" text-anchor="start" font-weight="bold">Scaled Bisector 1000 * sin(5*T*delta)</text>
+  <line x1="90" y1="224" x2="90" y2="450" stroke="#475569" stroke-width="2"/>
+  <line x1="90" y1="450" x2="666" y2="450" stroke="#475569" stroke-width="2"/>
+  <line x1="85" y1="232" x2="90" y2="232" stroke="#475569" stroke-width="1"/>
+  <text x="82" y="236" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="end">320</text>
+  <line x1="85" y1="285" x2="90" y2="285" stroke="#475569" stroke-width="1"/>
+  <text x="82" y="289" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="end">-35</text>
+  <line x1="85" y1="337" x2="90" y2="337" stroke="#475569" stroke-width="1"/>
+  <text x="82" y="341" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="end">-390</text>
+  <line x1="85" y1="390" x2="90" y2="390" stroke="#475569" stroke-width="1"/>
+  <text x="82" y="394" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="end">-745</text>
+  <line x1="85" y1="442" x2="90" y2="442" stroke="#475569" stroke-width="1"/>
+  <text x="82" y="446" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="end">-1100</text>
+  <line x1="100" y1="450" x2="100" y2="455" stroke="#475569" stroke-width="1"/>
+  <text x="100" y="469" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="middle">1</text>
+  <line x1="258" y1="450" x2="258" y2="455" stroke="#475569" stroke-width="1"/>
+  <text x="258" y="469" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="middle">75</text>
+  <line x1="419" y1="450" x2="419" y2="455" stroke="#475569" stroke-width="1"/>
+  <text x="419" y="469" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="middle">150</text>
+  <line x1="580" y1="450" x2="580" y2="455" stroke="#475569" stroke-width="1"/>
+  <text x="580" y="469" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="middle">225</text>
+  <line x1="636" y1="450" x2="636" y2="455" stroke="#475569" stroke-width="1"/>
+  <text x="636" y="469" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="middle">251</text>
+  <text x="378" y="488" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#475569" text-anchor="middle" font-weight="bold">Recurrence Step T</text>
+  <line x1="92" y1="280" x2="666" y2="280" stroke="#D97706" stroke-width="1" stroke-dasharray="5 4"/>
+  <line x1="638" y1="224" x2="638" y2="448" stroke="#DC2626" stroke-width="2" stroke-dasharray="5 4"/>
+  <polyline points="100,282 151,325 205,366 258,399 312,420 368,428 419,421 473,401 527,369 580,328 613,301 634,283 636,281 638,279 645,274 656,265" fill="none" stroke="#1B4FD8" stroke-width="2"/>
+  <circle cx="100" cy="282" r="4" fill="#1B4FD8" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="151" cy="325" r="4" fill="#1B4FD8" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="205" cy="366" r="4" fill="#1B4FD8" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="258" cy="399" r="4" fill="#1B4FD8" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="312" cy="420" r="4" fill="#1B4FD8" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="368" cy="428" r="4" fill="#1B4FD8" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="419" cy="421" r="4" fill="#1B4FD8" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="473" cy="401" r="4" fill="#1B4FD8" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="527" cy="369" r="4" fill="#1B4FD8" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="580" cy="328" r="4" fill="#1B4FD8" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="613" cy="301" r="4" fill="#1B4FD8" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="634" cy="283" r="4" fill="#1B4FD8" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="636" cy="281" r="4" fill="#1B4FD8" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="638" cy="279" r="4" fill="#1B4FD8" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="645" cy="274" r="4" fill="#1B4FD8" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="656" cy="265" r="4" fill="#1B4FD8" stroke="#FFFFFF" stroke-width="1"/>
+  <text x="234" y="268" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#D97706" text-anchor="middle" font-weight="bold">Sector Wall S_5 = 0</text>
+  <text x="626" y="250" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#DC2626" text-anchor="end" font-weight="bold">Cliff T*=252</text>
+  <line x1="368" y1="421" x2="368" y2="410" stroke="#1B4FD8" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="368" y="402" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#1B4FD8" text-anchor="middle" font-weight="bold">Min -1000 (T=126)</text>
+  <text x="626" y="271" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#1B4FD8" text-anchor="end" font-weight="bold">Flip &gt;0 (T*=252)</text>
+  <rect x="708" y="98" width="676" height="408" rx="8" ry="8" fill="#FFFFFF" stroke="#CBD5F5" stroke-width="2"/>
+  <rect x="718" y="111" width="4" height="18" data-kind="bar" fill="#D97706" stroke="none"/>
+  <text x="730" y="125" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#0F172A" text-anchor="start" font-weight="bold">B. bfloat16 (p = 8) Prefix Counter Saturation Cliff at N = 257</text>
+  <text x="730" y="144" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#475569" text-anchor="start">Exact Z Counter vs fl_8(acc + 1) Stalling Permanently at 2^8 = 256</text>
+  <line x1="718" y1="154" x2="1374" y2="154" stroke="#D1D5DB" stroke-width="1"/>
+  <rect x="724" y="167" width="12" height="12" data-kind="bar" rx="2" ry="2" fill="#059669" stroke="none"/>
+  <text x="742" y="177" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#334155" text-anchor="start" font-weight="bold">Exact Z Prefix Counter</text>
+  <rect x="936" y="167" width="12" height="12" data-kind="bar" rx="2" ry="2" fill="#DC2626" stroke="none"/>
+  <text x="954" y="177" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#334155" text-anchor="start" font-weight="bold">bfloat16 fl_8 Counter</text>
+  <text x="724" y="199" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#475569" text-anchor="start" font-weight="bold">Stored Counter Value</text>
+  <line x1="766" y1="224" x2="766" y2="450" stroke="#475569" stroke-width="2"/>
+  <line x1="766" y1="450" x2="1358" y2="450" stroke="#475569" stroke-width="2"/>
+  <line x1="761" y1="232" x2="766" y2="232" stroke="#475569" stroke-width="1"/>
+  <text x="758" y="236" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="end">320</text>
+  <line x1="761" y1="285" x2="766" y2="285" stroke="#475569" stroke-width="1"/>
+  <text x="758" y="289" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="end">240</text>
+  <line x1="761" y1="337" x2="766" y2="337" stroke="#475569" stroke-width="1"/>
+  <text x="758" y="341" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="end">160</text>
+  <line x1="761" y1="390" x2="766" y2="390" stroke="#475569" stroke-width="1"/>
+  <text x="758" y="394" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="end">80</text>
+  <line x1="761" y1="442" x2="766" y2="442" stroke="#475569" stroke-width="1"/>
+  <text x="758" y="446" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="end">0</text>
+  <line x1="776" y1="450" x2="776" y2="455" stroke="#475569" stroke-width="1"/>
+  <text x="776" y="469" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="middle">1</text>
+  <line x1="896" y1="450" x2="896" y2="455" stroke="#475569" stroke-width="1"/>
+  <text x="896" y="469" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="middle">64</text>
+  <line x1="1018" y1="450" x2="1018" y2="455" stroke="#475569" stroke-width="1"/>
+  <text x="1018" y="469" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="middle">128</text>
+  <line x1="1141" y1="450" x2="1141" y2="455" stroke="#475569" stroke-width="1"/>
+  <text x="1141" y="469" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="middle">192</text>
+  <line x1="1261" y1="450" x2="1261" y2="455" stroke="#475569" stroke-width="1"/>
+  <text x="1261" y="469" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="middle">255</text>
+  <line x1="1348" y1="450" x2="1348" y2="455" stroke="#475569" stroke-width="1"/>
+  <text x="1348" y="469" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" text-anchor="middle">300</text>
+  <text x="1062" y="488" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#475569" text-anchor="middle" font-weight="bold">Prefix Count Step N</text>
+  <line x1="1265" y1="224" x2="1265" y2="448" stroke="#DC2626" stroke-width="2" stroke-dasharray="5 4"/>
+  <polyline points="776,442 896,400 1018,358 1141,316 1261,275 1263,274 1265,274 1290,265 1348,246" fill="none" stroke="#059669" stroke-width="2"/>
+  <circle cx="776" cy="442" r="4" fill="#059669" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="896" cy="400" r="4" fill="#059669" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="1018" cy="358" r="4" fill="#059669" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="1141" cy="316" r="4" fill="#059669" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="1261" cy="275" r="4" fill="#059669" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="1263" cy="274" r="4" fill="#059669" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="1265" cy="274" r="4" fill="#059669" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="1290" cy="265" r="4" fill="#059669" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="1348" cy="246" r="4" fill="#059669" stroke="#FFFFFF" stroke-width="1"/>
+  <polyline points="776,442 896,400 1018,358 1141,316 1261,275 1263,274 1265,274 1290,274 1348,274" fill="none" stroke="#DC2626" stroke-width="2"/>
+  <circle cx="776" cy="442" r="4" fill="#DC2626" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="896" cy="400" r="4" fill="#DC2626" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="1018" cy="358" r="4" fill="#DC2626" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="1141" cy="316" r="4" fill="#DC2626" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="1261" cy="275" r="4" fill="#DC2626" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="1263" cy="274" r="4" fill="#DC2626" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="1265" cy="274" r="4" fill="#DC2626" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="1290" cy="274" r="4" fill="#DC2626" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="1348" cy="274" r="4" fill="#DC2626" stroke="#FFFFFF" stroke-width="1"/>
+  <text x="1253" y="250" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#DC2626" text-anchor="end" font-weight="bold">Stall N=257</text>
+  <text x="1253" y="266" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#DC2626" text-anchor="end" font-weight="bold">N=257 -&gt; 256</text>
+  <line x1="1341" y1="276" x2="1323" y2="283" stroke="#DC2626" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="1330" y="296" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#DC2626" text-anchor="end" font-weight="bold">Flat 256</text>
+  <rect x="16" y="522" width="1368" height="366" rx="8" ry="8" fill="#FFFFFF" stroke="#CBD5F5" stroke-width="2"/>
+  <rect x="26" y="535" width="4" height="18" data-kind="bar" fill="#1B4FD8" stroke="none"/>
+  <text x="38" y="549" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#0F172A" text-anchor="start" font-weight="bold">C. Certified IEEE-754 Finite-Precision Horizon Cliff Table (100% Integer Mantissa Arithmetic)</text>
+  <text x="38" y="568" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#475569" text-anchor="start">All Precision Barriers Derived &amp; Verified Over Z[1/2] Without Instantiating a Single Python float</text>
+  <line x1="26" y1="578" x2="1374" y2="578" stroke="#D1D5DB" stroke-width="1"/>
+  <rect x="30" y="588" width="289" height="35" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="174" y="608" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#F8FAFC" text-anchor="middle" font-weight="bold">Mechanism / Primitive</text>
+  <rect x="319" y="588" width="163" height="35" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="400" y="608" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#F8FAFC" text-anchor="middle" font-weight="bold">Format (Bits)</text>
+  <rect x="482" y="588" width="182" height="35" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="573" y="608" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#F8FAFC" text-anchor="middle" font-weight="bold">Exact Cliff Step</text>
+  <rect x="664" y="588" width="415" height="35" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="871" y="608" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#F8FAFC" text-anchor="middle" font-weight="bold">Algebraic Cause</text>
+  <rect x="1079" y="588" width="291" height="35" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="1224" y="608" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#F8FAFC" text-anchor="middle" font-weight="bold">Z-Decompiler Remedy</text>
+  <rect x="30" y="623" width="289" height="35" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="174" y="643" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">Causal Prefix Counter</text>
+  <rect x="319" y="623" width="163" height="35" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="400" y="643" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">bfloat16 (p=8)</text>
+  <rect x="482" y="623" width="182" height="35" fill="#FFD8D8" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="573" y="643" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#B91C1C" text-anchor="middle" font-weight="bold">N* = 257</text>
+  <rect x="664" y="623" width="415" height="35" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="871" y="643" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">ulp(256) = 2 =&gt; fl_8(256 + 1) = 256</text>
+  <rect x="1079" y="623" width="291" height="35" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1224" y="643" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">Exact Z / Modular Tropical</text>
+  <rect x="30" y="658" width="289" height="35" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="174" y="678" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">Uniform AHAT Normalizer</text>
+  <rect x="319" y="658" width="163" height="35" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="400" y="678" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">bfloat16 (p=8)</text>
+  <rect x="482" y="658" width="182" height="35" fill="#FFD8D8" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="573" y="678" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#B91C1C" text-anchor="middle" font-weight="bold">N* = 257</text>
+  <rect x="664" y="658" width="415" height="35" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="871" y="678" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">Denominator 257 rounds to 256 tie</text>
+  <rect x="1079" y="658" width="291" height="35" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1224" y="678" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">Division-Free Tropical-RASP</text>
+  <rect x="30" y="693" width="289" height="35" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="174" y="713" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">Balanced Dyck / MAJ Offset</text>
+  <rect x="319" y="693" width="163" height="35" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="400" y="713" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">bfloat16 (p=8)</text>
+  <rect x="482" y="693" width="182" height="35" fill="#FFD8D8" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="573" y="713" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#B91C1C" text-anchor="middle" font-weight="bold">T* = 512</text>
+  <rect x="664" y="693" width="415" height="35" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="871" y="713" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">Midpoint bias 256 + 1 collapses to 256</text>
+  <rect x="1079" y="693" width="291" height="35" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1224" y="713" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">Zero-Centered Z Stack</text>
+  <rect x="30" y="728" width="289" height="35" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="174" y="748" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">d=3 A_5 Householder Rotor</text>
+  <rect x="319" y="728" width="163" height="35" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="400" y="748" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">bfloat16 (p=8)</text>
+  <rect x="482" y="728" width="182" height="35" fill="#FFD8D8" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="573" y="748" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#B91C1C" text-anchor="middle" font-weight="bold">T* = 252</text>
+  <rect x="664" y="728" width="415" height="35" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="871" y="748" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">fl_8(-sin,cos)=(-50,69)/7261^(1/2) drift</text>
+  <rect x="1079" y="728" width="291" height="35" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1224" y="748" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">d=4 GL_4(Z) Cartan Exact</text>
+  <rect x="30" y="763" width="289" height="35" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="174" y="783" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">Reversed H(u_1)H(u_2) Order</text>
+  <rect x="319" y="763" width="163" height="35" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="400" y="783" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">bfloat16 (p=8)</text>
+  <rect x="482" y="763" width="182" height="35" fill="#FFD8D8" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="573" y="783" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#B91C1C" text-anchor="middle" font-weight="bold">T* = 1</text>
+  <rect x="664" y="763" width="415" height="35" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="871" y="783" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">Immediate opposite orientation S_5 &gt; 0</text>
+  <rect x="1079" y="763" width="291" height="35" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1224" y="783" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">Canonical Word-Order Check</text>
+  <rect x="30" y="798" width="289" height="35" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="174" y="818" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">Float32 Prefix Counter</text>
+  <rect x="319" y="798" width="163" height="35" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="400" y="818" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">float32 (p=24)</text>
+  <rect x="482" y="798" width="182" height="35" fill="#FFD8D8" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="573" y="818" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#B91C1C" text-anchor="middle" font-weight="bold">N* = 16777217</text>
+  <rect x="664" y="798" width="415" height="35" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="871" y="818" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">ulp(2^24) = 2 =&gt; fl_24(16777217) stalls</text>
+  <rect x="1079" y="798" width="291" height="35" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1224" y="818" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#0F172A" text-anchor="middle">Unbounded Exact Z Automaton</text>
+</svg>

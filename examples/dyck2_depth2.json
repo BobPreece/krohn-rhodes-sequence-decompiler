@@ -1,0 +1,11 @@
+{
+  "model_type": "nope_crasp",
+  "name": "dyck2_depth2",
+  "alphabet": [
+    "(",
+    ")",
+    "[",
+    "]"
+  ],
+  "circuit": "Dyck_2_2"
+}

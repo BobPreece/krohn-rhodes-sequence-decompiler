@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900">
+  <rect x="0" y="0" width="1400" height="900" fill="#F8FAFC" stroke="none"/>
+  <rect x="16" y="12" width="1368" height="74" rx="8" ry="8" fill="#0F172A" stroke="#334155" stroke-width="2"/>
+  <line x1="28" y1="22" x2="28" y2="76" stroke="#8B5CF6" stroke-width="4"/>
+  <rect x="1204" y="32" width="164" height="34" rx="6" ry="6" fill="#1F2937" stroke="#8B5CF6" stroke-width="1"/>
+  <text x="1286" y="52" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#93C5FD" text-anchor="middle" font-weight="bold">TRAP_2 &amp; CLAIM B1</text>
+  <text x="42" y="42" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="20" fill="#F8FAFC" text-anchor="start" font-weight="bold">Fig 06 | Green's D-Class Eggbox Structure &amp; Holonomy Wreath Cascades</text>
+  <text x="42" y="68" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#CBD5F5" text-anchor="start">Word-Order R/L/H Ideals (TRAP_2 Dual-Idempotent R-Class) &amp; Subset-Bounded Zeiger/Holonomy</text>
+  <rect x="16" y="98" width="676" height="396" rx="8" ry="8" fill="#FFFFFF" stroke="#CBD5F5" stroke-width="2"/>
+  <rect x="26" y="111" width="4" height="18" data-kind="bar" fill="#DC2626" stroke="none"/>
+  <text x="38" y="125" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#0F172A" text-anchor="start" font-weight="bold">A. Green's Eggbox Tables: Flip-Flop U_2 (|M|=3) &amp; D_1 (|M|=6)</text>
+  <text x="38" y="144" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#475569" text-anchor="start">Under Word-Order M_x &lt;&gt; M_y = M_y M_x, U_2 Places {a*, b*} in One R-Class (Fails R^w)</text>
+  <line x1="26" y1="154" x2="682" y2="154" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="32" y="178" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#0F172A" text-anchor="start" font-weight="bold">U_2: D_0 = {I*} (Rank 2) &amp; D_1 = {a*, b*} (Rank 1: 1 R-Class, 2 L-Classes!)</text>
+  <text x="153" y="198" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#475569" text-anchor="middle">L_a (im=e1)</text>
+  <text x="269" y="198" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#475569" text-anchor="middle">L_b (im=e2)</text>
+  <text x="87" y="220" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#475569" text-anchor="end">R_reset</text>
+  <rect x="95" y="204" width="116" height="27" fill="#FFD8D8" stroke="#DC2626" stroke-width="1"/>
+  <text x="153" y="220" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#B91C1C" text-anchor="middle" font-weight="bold">a*</text>
+  <rect x="211" y="204" width="116" height="27" fill="#FFD8D8" stroke="#DC2626" stroke-width="1"/>
+  <text x="269" y="220" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#B91C1C" text-anchor="middle" font-weight="bold">b*</text>
+  <text x="32" y="259" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#0F172A" text-anchor="start" font-weight="bold">D_1 = M((ab)*): Regular Rank-1 D-Class (2 R-Classes x 2 L-Classes) + Zero {0*}</text>
+  <text x="125" y="279" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#475569" text-anchor="middle">L_1</text>
+  <text x="241" y="279" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#475569" text-anchor="middle">L_2</text>
+  <text x="59" y="301" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#475569" text-anchor="end">R_1</text>
+  <rect x="67" y="285" width="116" height="27" fill="#DCFCDA" stroke="#059669" stroke-width="1"/>
+  <text x="125" y="301" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#047857" text-anchor="middle" font-weight="bold">ab*</text>
+  <rect x="183" y="285" width="116" height="27" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="241" y="301" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#334155" text-anchor="middle">a</text>
+  <text x="59" y="328" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#475569" text-anchor="end">R_2</text>
+  <rect x="67" y="312" width="116" height="27" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="125" y="328" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#334155" text-anchor="middle">b</text>
+  <rect x="183" y="312" width="116" height="27" fill="#DCFCDA" stroke="#059669" stroke-width="1"/>
+  <text x="241" y="328" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#047857" text-anchor="middle" font-weight="bold">ba*</text>
+  <rect x="708" y="98" width="676" height="396" rx="8" ry="8" fill="#FFFFFF" stroke="#CBD5F5" stroke-width="2"/>
+  <rect x="718" y="111" width="4" height="18" data-kind="bar" fill="#1B4FD8" stroke="none"/>
+  <text x="730" y="125" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#0F172A" text-anchor="start" font-weight="bold">B. Full Transformation Monoid T_3 (|M|=27) Eggbox Anatomy</text>
+  <text x="730" y="144" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#475569" text-anchor="start">Totals Across 3 J/D-Classes: |R| = 1+3+1 = 5, |L| = 1+3+3 = 7, |H| = 1+9+3 = 13</text>
+  <line x1="718" y1="154" x2="1374" y2="154" stroke="#D1D5DB" stroke-width="1"/>
+  <rect x="722" y="164" width="109" height="29" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="776" y="181" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#F8FAFC" text-anchor="middle" font-weight="bold">D-Class</text>
+  <rect x="831" y="164" width="63" height="29" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="862" y="181" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#F8FAFC" text-anchor="middle" font-weight="bold">|Im|</text>
+  <rect x="894" y="164" width="211" height="29" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="999" y="181" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#F8FAFC" text-anchor="middle" font-weight="bold">R x L Grid</text>
+  <rect x="1105" y="164" width="137" height="29" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="1173" y="181" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#F8FAFC" text-anchor="middle" font-weight="bold">Group H_e</text>
+  <rect x="1242" y="164" width="54" height="29" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="1269" y="181" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#F8FAFC" text-anchor="middle" font-weight="bold">|D|</text>
+  <rect x="1296" y="164" width="74" height="29" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="1333" y="181" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#F8FAFC" text-anchor="middle" font-weight="bold">Idems</text>
+  <rect x="722" y="193" width="109" height="29" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="776" y="210" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">D_3 (Top)</text>
+  <rect x="831" y="193" width="63" height="29" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="862" y="210" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">3</text>
+  <rect x="894" y="193" width="211" height="29" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="999" y="210" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">1 x 1 (1 H)</text>
+  <rect x="1105" y="193" width="137" height="29" fill="#DCFCDA" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1173" y="210" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#047857" text-anchor="middle" font-weight="bold">S_3 (|G|=6)</text>
+  <rect x="1242" y="193" width="54" height="29" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1269" y="210" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">6</text>
+  <rect x="1296" y="193" width="74" height="29" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1333" y="210" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">1</text>
+  <rect x="722" y="222" width="109" height="29" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="776" y="239" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">D_2 (Mid)</text>
+  <rect x="831" y="222" width="63" height="29" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="862" y="239" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">2</text>
+  <rect x="894" y="222" width="211" height="29" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="999" y="239" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">3 x 3 (9 H)</text>
+  <rect x="1105" y="222" width="137" height="29" fill="#DCFCDA" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1173" y="239" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#047857" text-anchor="middle" font-weight="bold">Z_2 (|G|=2)</text>
+  <rect x="1242" y="222" width="54" height="29" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1269" y="239" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">18</text>
+  <rect x="1296" y="222" width="74" height="29" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1333" y="239" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">6</text>
+  <rect x="722" y="251" width="109" height="29" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="776" y="268" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">D_1 (Bot)</text>
+  <rect x="831" y="251" width="63" height="29" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="862" y="268" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">1</text>
+  <rect x="894" y="251" width="211" height="29" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="999" y="268" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">1 x 3 (3 H)</text>
+  <rect x="1105" y="251" width="137" height="29" fill="#DCF0FF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1173" y="268" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#1B4FD8" text-anchor="middle" font-weight="bold">{e} (|G|=1)</text>
+  <rect x="1242" y="251" width="54" height="29" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1269" y="268" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">3</text>
+  <rect x="1296" y="251" width="74" height="29" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1333" y="268" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">3</text>
+  <rect x="722" y="280" width="109" height="29" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="776" y="297" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">Total T_3</text>
+  <rect x="831" y="280" width="63" height="29" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="862" y="297" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">1..3</text>
+  <rect x="894" y="280" width="211" height="29" fill="#F4DBFF" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="999" y="297" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#6D28D9" text-anchor="middle" font-weight="bold">|R|=5, |L|=7, |H|=13</text>
+  <rect x="1105" y="280" width="137" height="29" fill="#DCFCDA" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1173" y="297" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#047857" text-anchor="middle" font-weight="bold">All Solvable</text>
+  <rect x="1242" y="280" width="54" height="29" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1269" y="297" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">27</text>
+  <rect x="1296" y="280" width="74" height="29" fill="#F1F5F9" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="1333" y="297" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#0F172A" text-anchor="middle">10</text>
+  <text x="724" y="340" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#0F172A" text-anchor="start" font-weight="bold">T_3 Rank-1 Reset D-Class (1 R-Class x 3 Constant L-Classes)</text>
+  <text x="845" y="360" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#475569" text-anchor="middle">const_0</text>
+  <text x="961" y="360" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#475569" text-anchor="middle">const_1</text>
+  <text x="1077" y="360" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#475569" text-anchor="middle">const_2</text>
+  <text x="779" y="382" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#475569" text-anchor="end">R_const</text>
+  <rect x="787" y="366" width="116" height="27" fill="#DCFCDA" stroke="#059669" stroke-width="1"/>
+  <text x="845" y="382" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#047857" text-anchor="middle" font-weight="bold">c0*</text>
+  <rect x="903" y="366" width="116" height="27" fill="#DCFCDA" stroke="#059669" stroke-width="1"/>
+  <text x="961" y="382" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#047857" text-anchor="middle" font-weight="bold">c1*</text>
+  <rect x="1019" y="366" width="116" height="27" fill="#DCFCDA" stroke="#059669" stroke-width="1"/>
+  <text x="1077" y="382" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#047857" text-anchor="middle" font-weight="bold">c2*</text>
+  <rect x="16" y="510" width="1368" height="378" rx="8" ry="8" fill="#FFFFFF" stroke="#CBD5F5" stroke-width="2"/>
+  <rect x="26" y="523" width="4" height="18" data-kind="bar" fill="#6D28D9" stroke="none"/>
+  <text x="38" y="537" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#0F172A" text-anchor="start" font-weight="bold">C. Reachable-Image Holonomy Krohn-Rhodes Wreath Cascades (|Im(M)| &lt;= |M|, Never 2^|Q|)</text>
+  <text x="38" y="556" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#475569" text-anchor="start">Comparing Solvable Wreath Decomposition of T_3 (Tier 5) vs Non-Solvable Simple Group Core A_5 (Tier 6)</text>
+  <line x1="26" y1="566" x2="1374" y2="566" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="34" y="603" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#0F172A" text-anchor="start" font-weight="bold">Solvable T_3 (|M|=27, 7 Image Subsets): U_2 wr Z_3 wr Z_2</text>
+  <rect x="32" y="616" width="78" height="28" rx="6" ry="6" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="71" y="633" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#F8FAFC" text-anchor="middle" font-weight="bold">sigma_t</text>
+  <rect x="634" y="685" width="52" height="28" rx="6" ry="6" fill="#DCF0FF" stroke="#1B4FD8" stroke-width="1"/>
+  <text x="660" y="702" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#1B4FD8" text-anchor="middle" font-weight="bold">T_3</text>
+  <line x1="113" y1="630" x2="539" y2="630" stroke="#334155" stroke-width="2"/>
+  <rect x="124" y="658" width="139" height="82" rx="6" ry="6" fill="#DCF0FF" stroke="#1B4FD8" stroke-width="2"/>
+  <line x1="193" y1="630" x2="193" y2="648" stroke="#334155" stroke-width="2"/>
+  <polygon points="193,655 189,648 197,648" fill="#334155" stroke="none"/>
+  <text x="193" y="679" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#0F172A" text-anchor="middle" font-weight="bold">U_2</text>
+  <text x="193" y="698" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#475569" text-anchor="middle">Reset Tile</text>
+  <text x="193" y="716" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#1B4FD8" text-anchor="middle" font-weight="bold">Aperiodic</text>
+  <line x1="266" y1="699" x2="287" y2="699" stroke="#6D28D9" stroke-width="2"/>
+  <polygon points="294,699 287,695 287,703" fill="#6D28D9" stroke="none"/>
+  <rect x="297" y="658" width="139" height="82" rx="6" ry="6" fill="#DCFCDA" stroke="#059669" stroke-width="2"/>
+  <line x1="366" y1="630" x2="366" y2="648" stroke="#334155" stroke-width="2"/>
+  <polygon points="366,655 362,648 370,648" fill="#334155" stroke="none"/>
+  <text x="366" y="679" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#0F172A" text-anchor="middle" font-weight="bold">Z_3</text>
+  <text x="366" y="698" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#475569" text-anchor="middle">Cyclic Prime</text>
+  <text x="366" y="716" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#059669" text-anchor="middle" font-weight="bold">Abelian p=3</text>
+  <line x1="439" y1="699" x2="460" y2="699" stroke="#6D28D9" stroke-width="2"/>
+  <polygon points="467,699 460,695 460,703" fill="#6D28D9" stroke="none"/>
+  <rect x="470" y="658" width="139" height="82" rx="6" ry="6" fill="#DCFCDA" stroke="#059669" stroke-width="2"/>
+  <line x1="539" y1="630" x2="539" y2="648" stroke="#334155" stroke-width="2"/>
+  <polygon points="539,655 535,648 543,648" fill="#334155" stroke="none"/>
+  <text x="539" y="679" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#0F172A" text-anchor="middle" font-weight="bold">Z_2</text>
+  <text x="539" y="698" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#475569" text-anchor="middle">Parity Swap</text>
+  <text x="539" y="716" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#059669" text-anchor="middle" font-weight="bold">Abelian p=2</text>
+  <line x1="612" y1="699" x2="624" y2="699" stroke="#1B4FD8" stroke-width="2"/>
+  <polygon points="631,699 624,695 624,703" fill="#1B4FD8" stroke="none"/>
+  <text x="716" y="603" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#0F172A" text-anchor="start" font-weight="bold">Non-Solvable A_5 (|M|=60, 1 Image Set): Simple Core Blocks TC^0</text>
+  <rect x="714" y="616" width="78" height="28" rx="6" ry="6" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="753" y="633" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#F8FAFC" text-anchor="middle" font-weight="bold">sigma_t</text>
+  <rect x="1314" y="685" width="54" height="28" rx="6" ry="6" fill="#DCF0FF" stroke="#1B4FD8" stroke-width="1"/>
+  <text x="1341" y="702" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#1B4FD8" text-anchor="middle" font-weight="bold">NC^1</text>
+  <line x1="795" y1="630" x2="1177" y2="630" stroke="#334155" stroke-width="2"/>
+  <rect x="806" y="658" width="225" height="82" rx="6" ry="6" fill="#DCF0FF" stroke="#1B4FD8" stroke-width="2"/>
+  <line x1="918" y1="630" x2="918" y2="648" stroke="#334155" stroke-width="2"/>
+  <polygon points="918,655 914,648 922,648" fill="#334155" stroke="none"/>
+  <text x="918" y="679" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#0F172A" text-anchor="middle" font-weight="bold">U_2</text>
+  <text x="918" y="698" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#475569" text-anchor="middle">Reset Guard</text>
+  <text x="918" y="716" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#1B4FD8" text-anchor="middle" font-weight="bold">Star-Free</text>
+  <line x1="1034" y1="699" x2="1055" y2="699" stroke="#6D28D9" stroke-width="2"/>
+  <polygon points="1062,699 1055,695 1055,703" fill="#6D28D9" stroke="none"/>
+  <rect x="1065" y="658" width="225" height="82" rx="6" ry="6" fill="#FFD8D8" stroke="#DC2626" stroke-width="2"/>
+  <line x1="1177" y1="630" x2="1177" y2="648" stroke="#334155" stroke-width="2"/>
+  <polygon points="1177,655 1173,648 1181,648" fill="#334155" stroke="none"/>
+  <text x="1177" y="679" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#0F172A" text-anchor="middle" font-weight="bold">A_5</text>
+  <text x="1177" y="698" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#475569" text-anchor="middle">Simple Group</text>
+  <text x="1177" y="716" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#DC2626" text-anchor="middle" font-weight="bold">Non-Solv 60</text>
+  <line x1="1293" y1="699" x2="1304" y2="699" stroke="#1B4FD8" stroke-width="2"/>
+  <polygon points="1311,699 1304,695 1304,703" fill="#1B4FD8" stroke="none"/>
+</svg>

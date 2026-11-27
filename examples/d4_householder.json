@@ -1,0 +1,52 @@
+{
+  "model_type": "householder_rnn",
+  "name": "d4_householder",
+  "dim": 2,
+  "alphabet": [
+    "r",
+    "s"
+  ],
+  "h0": [
+    1,
+    0
+  ],
+  "generator_normals": {
+    "r": [
+      [
+        1,
+        -1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "s": [
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  "readout": {
+    "mode": "nearest_prototype",
+    "prototypes": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        -1,
+        0
+      ],
+      [
+        0,
+        -1
+      ]
+    ]
+  }
+}
